@@ -3001,3 +3001,10 @@ body.st main.bg-gradient-to-br.from-white { background: #fff !important; }
 
 /* Keep the verification date inside the rounded table corners. */
 .st #businessTable caption { padding-inline: 1rem; }
+
+/* Map payment cells: readable text ("Ja" / "Niet vermeld") in the sticker style.
+   The text stays for search engines, AI summaries and screen readers. */
+.st #businessTable td[data-listed] { font-size: 0.85rem; white-space: nowrap; }
+.st #businessTable td[data-listed="yes"]::before { content: "✓"; display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; margin-right: 0.35rem; border: 2px solid var(--st-ink); border-radius: 50%; background: #c8f5d6; color: #0b6b2f; font-weight: 800; font-size: 0.8rem; line-height: 1; box-shadow: 2px 2px 0 var(--st-ink); vertical-align: middle; }
+.st #businessTable td[data-listed="yes"] { color: #0b6b2f; }
+.st #businessTable td[data-listed="unknown"] { color: #71717a; font-weight: 600; white-space: normal; }
