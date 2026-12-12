@@ -969,6 +969,11 @@ Search Console had five weeks of data, so this round follows the numbers instead
 - Not added after review: `rel="llms"` link tags. They are not a registered link relation; the existing `rel="describedby"` link already points AI tools to `llms.txt`.
 
 ## Maintenance notes
+
+### Contributor checks for 12 December 2026
+
+- The contributor and agent guides now include the support form tests that GitHub runs on pull requests. The browser checks are listed separately. No visitor-facing pages changed.
+
 ### README refresh - 18 November 2026
 - The README now opens with the logo, live links and screenshots of the homepage (desktop and phone) and the map page, stored in `docs/img/`.
 - Added a short "How the site works" diagram (pull request, checks, preview, Cloudflare Pages, support forms to Telegram) and listed the blog how-to and the licence in the documentation map.
