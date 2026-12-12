@@ -959,6 +959,7 @@ Search Console had five weeks of data, so this round follows the numbers instead
 - The homepages link to the Dutch Tax Administration and distinguish privately held bitcoin from payments for work. The answers in the page metadata match the visible FAQs.
 - The map lists payment methods in words for all 43 businesses. A missing entry means we have no information. Check with the business before travelling. The summaries now use explicit listing fields instead of icon colours.
 - Smaller screens can load lighter versions of the five meetup posters. The business search box stays in view when you scroll across the table.
+- The header fits 320-pixel screens without pushing the menu off the edge.
 
 ## Maintenance notes
 ### README refresh - 18 November 2026

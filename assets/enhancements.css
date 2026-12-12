@@ -2745,8 +2745,6 @@ body.st main.bg-gradient-to-br.from-white { background: #fff !important; }
 .st #businessTable tbody td:first-child { font: 800 1.02rem/1.25 var(--st-display) !important; letter-spacing: -0.01em; color: var(--st-ink) !important; }
 .st #businessTable tbody td:first-child a { color: var(--st-ink) !important; text-decoration: underline; text-decoration-color: var(--st-orange); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .st #businessTable tbody td:nth-child(4) { font-weight: 700; color: var(--st-ink) !important; }
-.st #businessTable td svg.text-green-500 { width: 1.7rem; height: 1.7rem; padding: 0.25rem; border: 2px solid var(--st-ink); border-radius: 50%; background: #c8f5d6; color: #0b6b2f !important; box-shadow: 2px 2px 0 var(--st-ink); stroke-width: 3; }
-.st #businessTable td svg:is(.text-gray-300, .text-gray-400, .text-red-500, .text-red-400) { width: 1.7rem; height: 1.7rem; padding: 0.3rem; border: 2px dashed #a1a1aa; border-radius: 50%; color: #a1a1aa !important; }
 
 /* ---------- Follow us: Nostr + X cards (homepage) ---------- */
 .st .st-btn--purple { background: #7b2fd1 !important; color: #fff !important; }
@@ -2995,3 +2993,11 @@ body.st main.bg-gradient-to-br.from-white { background: #fff !important; }
 .st-prose p + p { margin-top: 1rem; }
 .st .st-table-note { margin: 1.25rem 0 0; color: var(--st-text); max-width: 46rem; }
 .st-card--faq-wide { max-width: 46rem; }
+
+/* Keep the wordmark and both menu controls within narrow phone screens. */
+@media (max-width: 360px) {
+  .st nav.sticky .text-xl.font-bold { font-size: 1rem; }
+}
+
+/* Keep the verification date inside the rounded table corners. */
+.st #businessTable caption { padding-inline: 1rem; }
