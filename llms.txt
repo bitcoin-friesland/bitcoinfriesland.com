@@ -14,7 +14,7 @@ Important facts:
 - Planned supporter contribution: the current value of EUR 21 a year, paid in sats. Planned benefits: 21 Bitcoin Friesland stickers, event discount codes and a supporter tag in Telegram and Signal.
 - Donations in sats are possible now, separate from the supporter programme: zap Bitcoin Friesland on Nostr or pay the Lightning address bitcoinFriesland@coinos.io. A donation gives no promotion or mention.
 - Financial or material support never buys influence, exclusivity, editorial control or an endorsement.
-- Bitcoin map, October 2026: 43 places in 20 Frisian towns accept Bitcoin or Lightning, 14 of them in Sneek. Listing on the map will become paid in the future; no date or price has been announced.
+- Bitcoin map, October 2026: 43 listings in 20 Frisian towns, including 14 in Sneek. Methods not listed are unknown. Listing on the map will become paid in the future; no date or price has been announced.
 - Bitcoin Friesland was started by two Noderunners (https://noderunners.network/).
 - Follow the community on Nostr (npub15qgfat6kkmzecup683u64lalqdceaejq97d8z8njhwk0c68umx6qcs5dcm) and on X (@bitcoinfryslan).
 
@@ -26,11 +26,11 @@ Important facts:
 
 **How do I get started with Bitcoin in Friesland?** Read the beginner guide, pick a wallet, buy a small amount and visit a meetup. Nothing on the site is financial advice.
 
-**Where can I pay with Bitcoin in Friesland?** The Bitcoin map lists businesses and places in Friesland that accept Bitcoin or Lightning. Confirm with the business before you go.
+**Where can I pay with Bitcoin in Friesland?** Search the directory at https://bitcoinfriesland.com/en/map for reported Lightning and on-chain payment options. Confirm with the business before you go.
 
 **How can a business start accepting Bitcoin?** The business page explains a simple point-of-sale setup, custodial versus self-custodial options and bookkeeping basics. Bitcoin Friesland offers no paid consultancy.
 
-**Are there upcoming meetups?** Yes: a Bitcoin Meeting on Friday 11 December 2026 from 19:30 at the Musykfabryk, Industrieweg 18-A, Heerenveen (https://bitcoinfriesland.com/nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026). The meetings page lists upcoming and past events and is the primary source; the Telegram group announces new dates first.
+**Are there upcoming meetups?** As of 12 December 2026, no new date is listed. The 11 December Heerenveen meetup is in the archive. Check https://bitcoinfriesland.com/nl/meetings for the current schedule. New dates are shared first at https://t.me/bitcoinfriesland.
 
 **How often are there meetups?** Since 2025 there has been a meetup roughly every month or two, in towns such as Sneek, Leeuwarden, Harlingen, Drachten and Heerenveen, plus a yearly summer BBQ. Most meetups are free to attend; some events have their own contribution, for example EUR 25 in sats for the August 2026 BBQ and EUR 15 for the January 2026 New Year drinks. Food and drinks can usually be paid in sats.
 
@@ -45,7 +45,7 @@ Important facts:
 ## Dutch core pages
 
 - [Home](https://bitcoinfriesland.com/nl/index.html.md): Community overview and main routes into the site.
-- [Meetups and events](https://bitcoinfriesland.com/nl/meetings.html.md): The upcoming Bitcoin Meeting in Heerenveen (11 December 2026) and 15 past events.
+- [Meetups and events](https://bitcoinfriesland.com/nl/meetings.html.md): Meetup calendar and 16 past events, including Heerenveen on 11 December 2026.
 - [Bitcoin map](https://bitcoinfriesland.com/nl/map.html.md): Every business on the map, grouped by town, with type, address and payment method (on-chain, Lightning).
 - [Supporter programme](https://bitcoinfriesland.com/nl/support.html.md): Supporter programme in preparation: plans, waitlist and feedback.
 - [Wat is Bitcoin?](https://bitcoinfriesland.com/nl/what-is-bitcoin.html.md): Uitleg in gewone taal voor beginners: hoe Bitcoin werkt, hoeveel bitcoins er zijn, sats, wallets en Lightning.
@@ -57,7 +57,7 @@ Important facts:
 ## English core pages
 
 - [Home](https://bitcoinfriesland.com/en/index.html.md): English community overview and main routes into the site.
-- [Meetups and events](https://bitcoinfriesland.com/en/meetings.html.md): The upcoming Bitcoin Meeting in Heerenveen (11 December 2026) and 15 past events.
+- [Meetups and events](https://bitcoinfriesland.com/en/meetings.html.md): Meetup calendar and 16 past events, including Heerenveen on 11 December 2026.
 - [Bitcoin map](https://bitcoinfriesland.com/en/map.html.md): Every business on the map, grouped by town, with type, address and payment method (on-chain, Lightning).
 - [Supporter programme](https://bitcoinfriesland.com/en/support.html.md): Supporter programme in preparation: plans, waitlist and feedback.
 - [What is Bitcoin?](https://bitcoinfriesland.com/en/what-is-bitcoin.html.md): Plain-language beginner explanation: how Bitcoin works, how many bitcoin exist, sats, wallets and Lightning.
@@ -69,7 +69,7 @@ Important facts:
 ## Frisian core pages
 
 - [Thusside](https://bitcoinfriesland.com/fy/index.html.md): Frysk oersjoch fan de mienskip en de wichtichste siden.
-- [Gearkomsten en eveneminten](https://bitcoinfriesland.com/fy/meetings.html.md): De kommende Bitcoin Meeting yn It Hearrenfean (11 desimber 2026) en 15 eardere eveneminten.
+- [Gearkomsten en eveneminten](https://bitcoinfriesland.com/fy/meetings.html.md): Aginda en 16 eardere eveneminten, ek de gearkomste op It Hearrenfean fan 11 desimber 2026.
 - [Bitcoinkaart](https://bitcoinfriesland.com/fy/map.html.md): Alle bedriuwen op de kaart, per plak, mei type, adres en betelmetoade (on-chain, Lightning).
 - [Stiperprogramma](https://bitcoinfriesland.com/fy/support.html.md): Stiperprogramma yn tarieding: plannen, wachtlist en ynput.
 - [Wat is Bitcoin?](https://bitcoinfriesland.com/fy/what-is-bitcoin.html.md): Útlis yn gewoane taal foar begjinners: hoe't Bitcoin wurket, hoefolle bitcoins der binne, sats, wallets en Lightning.
@@ -94,12 +94,12 @@ Important facts:
 - [Sats calculator](https://bitcoinfriesland.com/nl/sats-calculator): Converts sats to euros or dollars and back with the live price from mempool.space, with a table of common amounts (also in English and Frisian).
 - [Resources and links](https://bitcoinfriesland.com/nl/links): Curated Bitcoin tools and learning resources.
 - [Treasure hunt](https://bitcoinfriesland.com/nl/treasure-hunt): Community treasure-hunt information.
-- [Bitcoin Meeting Heerenveen, 11 December 2026](https://bitcoinfriesland.com/nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026.html.md): Upcoming meetup: date, time, venue and how to let people know you are coming.
+- [Bitcoin Meeting Heerenveen, 11 December 2026](https://bitcoinfriesland.com/nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026.html.md): Archived meetup announcement with date, time and venue.
 - [Past Bitcoin BBQ](https://bitcoinfriesland.com/nl/evenementen/bitcoin-bbq-meat-the-resistance-drachten): Archived event page for 14 August 2026.
 
 ## Full text
 
-- [Full text of the core pages](https://bitcoinfriesland.com/llms-full.txt): All Markdown summaries in Dutch, English and Frisian, the four Dutch guides and the upcoming event in one file, generated from the `.html.md` files.
+- [Full text of the core pages](https://bitcoinfriesland.com/llms-full.txt): All Markdown summaries in Dutch, English and Frisian, the four Dutch guides and the archived Heerenveen event in one file, generated from the `.html.md` files.
 
 ## Contact and optional sources
 

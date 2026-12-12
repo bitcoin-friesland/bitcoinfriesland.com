@@ -12,7 +12,7 @@ const languages = [
   ['fy', 'Frisian'],
 ];
 const pages = ['index', 'what-is-bitcoin', 'meetings', 'map', 'support', 'about', 'consumers', 'business', 'sats-calculator'];
-// Dutch-only pages: the four guides and the upcoming event.
+// Dutch-only pages: the four guides and the Heerenveen event archive.
 const dutchOnly = [
   'blog/beginnen-met-bitcoin-in-friesland',
   'blog/bitcoin-veilig-bewaren',

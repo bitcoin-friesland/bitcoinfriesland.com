@@ -2,7 +2,7 @@
 # Language note: keep documentation and comments in English unless a user explicitly requests otherwise.
 
 ## Quick facts
-- Event listings were reviewed on 7 November 2026: one upcoming event (Bitcoin Meeting Heerenveen, Friday 11 December 2026, 19:30, Musykfabryk) with its own page `nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026`, and 15 past events, in the same order in all locales. Each event is an `st-event` card (structure in DESIGN.md). After 11 December 2026, move the card to the top of `#past-events` with the past tag, restore the empty upcoming notice, set the event page status to past and update the meetings summaries and `llms.txt`; there is no automatic date rollover.
+- On 12 December 2026 all three meetings pages list 16 past events, most recently the 11 December Heerenveen meetup, and no upcoming date. Keep the past ItemList, card order and counts aligned. When archiving a meetup, restore the empty notice if needed and update the event page, meetings summaries, llms.txt and generated files. There is no automatic archive rollover.
 - Static multilingual site for Bitcoin Friesland; no build step required (serve HTML/CSS/JS directly). Root `index.html` redirects to Dutch `nl/`.
 - Languages live in sibling folders `nl/`, `en/`, `fy/` with matching pages: `index.html`, `business.html`, `consumers.html`, `meetings.html`, `map.html`, `links.html`, `about.html`, `support.html`, `treasure-hunt.html`, `what-is-bitcoin.html`, `sats-calculator.html`. Dutch-only: `nl/blog/` (four guides) and `nl/evenementen/`.
 - Brand assets and optimized images live in `assets/images/`; logos/flags use `<picture>` with WebP + PNG fallbacks and explicit width/height.
@@ -16,7 +16,7 @@
 - Caches the header and updates its shadow only when crossing the top-of-page boundary, using a passive scroll listener.
 - Makes tables sortable by clicking headers or using Enter/Space (adds localized accessible labels, `.sort-indicator` spans and `aria-sort` on DOMContentLoaded; first use sorts ascending and respects the page language).
 - Live widgets: footer block height, live bitcoin supply, sats calculator with its amounts table, quote of the day, Nostr latest note, copy buttons, the meetup "Lees meer" toggle, dated notices (`data-hide-after`), reading progress and back-to-top (see DESIGN.md section 5). All degrade silently without network.
-- The homepage "next meetup" strip (nl/en/fy) hides itself after 11 December 2026 through `data-hide-after`; remove the markup when you archive the event.
+- For a new meetup, the homepage strip can use `data-hide-after` with the local UTC offset. Remove the strip in all three languages when archiving the event so crawlers also see the change.
 - The supporter signup popup code is dormant: the programme is "in preparation" and no page contains the popup trigger. The generic form's waitlist/feedback choice is what visitors use.
 - Supporter validation is step-aware: JS sets noValidate, then explicitly validates details/preferences and reveals invalid steps before focusing fields. Trim required names/addresses. Postal fields are disabled for pickup so FormData excludes them, but values remain available if mail is reselected.
 - Keep form logic centralized: `advanceStep` handles both Enter and next buttons, `validateFields` handles normalization/native validity/focus, and `markFormSubmitting` supplies both forms' localized busy state. Named step constants and cached static panels/address fields live inside the supporter initializer.

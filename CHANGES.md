@@ -953,6 +953,13 @@ Search Console had five weeks of data, so this round follows the numbers instead
 - A reading progress bar on the guides, a back-to-top sticker on long pages, yellow text selection, a big faint X behind the X card, and FAQ answers that open smoothly.
 - "Chat Mee Met Onze Community" Stopped Shouting In Title Case.
 
+## Round 49: Local listings and the meetup archive (12 December 2026)
+
+- The 11 December Heerenveen meetup now appears first in the archive. The event page, all three calendars, homepages and summaries no longer invite visitors to an expired event.
+- The homepages link to the Dutch Tax Administration and distinguish privately held bitcoin from payments for work. The answers in the page metadata match the visible FAQs.
+- The map lists payment methods in words for all 43 businesses. A missing entry means we have no information. Check with the business before travelling. The summaries now use explicit listing fields instead of icon colours.
+- Smaller screens can load lighter versions of the five meetup posters. The business search box stays in view when you scroll across the table.
+
 ## Maintenance notes
 ### README refresh - 18 November 2026
 - The README now opens with the logo, live links and screenshots of the homepage (desktop and phone) and the map page, stored in `docs/img/`.

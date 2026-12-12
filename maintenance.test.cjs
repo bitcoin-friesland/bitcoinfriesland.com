@@ -5,6 +5,62 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 const { preparePreview } = require('./prepare-preview.cjs');
 
+function structuredData(html) {
+  return [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .map(match => JSON.parse(match[1]));
+}
+
+for (const locale of ['nl', 'en', 'fy']) {
+  const read = file => fs.readFileSync(path.join(__dirname, locale, file), 'utf8');
+
+  test(`${locale}: past meetup links and order match the archive metadata`, () => {
+    const meetings = read('meetings.html');
+    const archive = meetings.split('id="past-events"')[1].split('</section>')[0];
+    const cards = [...archive.matchAll(/<article class="st-event"[^>]*>([\s\S]*?)<\/article>/g)];
+    const list = structuredData(meetings).flatMap(data => data['@graph'] || [])
+      .find(node => node.mainEntity?.['@type'] === 'ItemList').mainEntity;
+    assert.equal(list.numberOfItems, cards.length);
+    assert.equal(list.itemListElement.length, cards.length);
+    cards.forEach(([, card], i) => {
+      const item = list.itemListElement[i];
+      assert.equal(item.position, i + 1);
+      const href = card.match(/class="st-event-cta"><a [^>]*href="([^"]+)"/)?.[1];
+      if (href) assert.equal(new URL(href, `https://bitcoinfriesland.com/${locale}/meetings`).href, new URL(item.url).href);
+    });
+    const slug = 'bitcoin-meeting-heerenveen-11-december-2026';
+    assert.ok(archive.includes(slug));
+    assert.ok(!meetings.split('id="upcoming-events"')[1].split('</section>')[0].includes(slug));
+    assert.ok(!read('index.html').includes(slug));
+    assert.ok(!read('meetings.html.md').split('## ')[1].includes(slug));
+  });
+
+  test(`${locale}: homepage tax answers match visible text and cite official guidance`, () => {
+    const home = read('index.html');
+    const faq = structuredData(home).find(data => data['@type'] === 'FAQPage');
+    const answers = [...home.matchAll(/<p>([^<]+)<\/p>\s*<p[^>]*><a [^>]*href="https:\/\/www\.belastingdienst\.nl\//g)];
+    assert.equal(answers.length, 2);
+    for (const [, answer] of answers) assert.ok(faq.mainEntity.some(q => q.acceptedAnswer.text === answer));
+  });
+}
+
+test('map status labels describe the same listings across languages', () => {
+  const labels = { nl: ['Ja', 'Niet vermeld'], en: ['Yes', 'Not listed'], fy: ['Ja', 'Net fermeld'] };
+  let reference;
+  for (const [locale, [yes, unknown]] of Object.entries(labels)) {
+    const html = fs.readFileSync(path.join(__dirname, locale, 'map.html'), 'utf8');
+    const rows = [...html.matchAll(/<tr\b[^>]*>\s*<td\b([\s\S]*?)<\/tr>/g)];
+    const statuses = rows.map(([, row]) => {
+      const fields = [...row.matchAll(/data-listed="(yes|unknown)">([^<]+)<\/td>/g)];
+      assert.equal(fields.length, 3);
+      for (const [, value, label] of fields) assert.equal(label, value === 'yes' ? yes : unknown);
+      return fields.map(field => field[1]);
+    });
+    assert.ok(statuses.length > 0);
+    reference ??= statuses;
+    assert.deepEqual(statuses, reference);
+  }
+});
+
 for (const locale of ['nl', 'en', 'fy']) {
   test(`${locale}: finished conference is archived without expired ticket promotions`, () => {
     const read = file => fs.readFileSync(path.join(__dirname, locale, file), 'utf8');

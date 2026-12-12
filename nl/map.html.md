@@ -1,12 +1,12 @@
 # Bitcoin Kaart Friesland
 
-De Bitcoin Kaart helpt bezoekers locaties in Friesland te vinden waar Bitcoin of Lightning wordt geaccepteerd. De menselijke webpagina bevat de actuele lijst en praktische betaalinformatie.
+Onze lijst bevat 43 bedrijven in 20 Friese plaatsen, waarvan 14 in Sneek. De interactieve kaart van BTC Map kan andere locaties tonen.
 
 ## Gebruik
 
 - Zoek in de bedrijvenlijst op naam, plaats of type. Wis de zoekopdracht om alle bedrijven weer te zien.
 
-- Controleer op de kaart of in de tabel welke betaalmethode een locatie ondersteunt.
+- Bekijk welke betaalmethoden per bedrijf vermeld staan. Een ontbrekende vermelding sluit een betaalmethode niet uit.
 - Vraag bij twijfel vooraf aan de ondernemer of Bitcoinbetaling op dat moment mogelijk is.
 - Vermeld een ontbrekende of verouderde locatie bij Bitcoin Friesland zodat de lijst kan worden bijgewerkt.
 
@@ -24,33 +24,33 @@ Een vermelding betekent dat de locatie Bitcoin accepteert of heeft geaccepteerd;
 ### Sneek (14)
 
 - Copy To Print: Drukkerij, G. Adolfstraat 36-C. Bitcoin: on-chain en Lightning.
-- IJssalon Eatalia: IJssalon, Leeuwarderweg 1. Bitcoin: alleen Lightning.
-- Emjoy: Broodjeszaak, Grootzand 49. Bitcoin: alleen Lightning.
+- IJssalon Eatalia: IJssalon, Leeuwarderweg 1. Bitcoin: Lightning (on-chain niet vermeld).
+- Emjoy: Broodjeszaak, Grootzand 49. Bitcoin: Lightning (on-chain niet vermeld).
 - FlyFix: Telefoon reparaties, Oosterdijk 64. Bitcoin: on-chain en Lightning.
-- Draaiorgelman Marwan Fouwels: Straatmuzikant, Centrum (Zaterdagen). Bitcoin: alleen Lightning.
-- Jennies Tafel: Tafel verhuur, Jousterkade 2. Bitcoin: alleen Lightning.
+- Draaiorgelman Marwan Fouwels: Straatmuzikant, Centrum (Zaterdagen). Bitcoin: Lightning (on-chain niet vermeld).
+- Jennies Tafel: Tafel verhuur, Jousterkade 2. Bitcoin: Lightning (on-chain niet vermeld).
 - Libellien: Kapper, Scharnestraat 28. Bitcoin: on-chain en Lightning.
 - Lotus Bio Shop: Natuurvoedingswinkel, Singel 5. Bitcoin: on-chain en Lightning.
 - MiGems: Edelstenen, Kleinzand 151. Bitcoin: on-chain en Lightning.
 - NOP design: Woonaccessoires, Grootzand 45. Bitcoin: on-chain en Lightning.
-- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: alleen Lightning.
+- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: Lightning (on-chain niet vermeld).
 - Perron 28: Kapper, Schoonheidssalon, Willemstraat 28. Bitcoin: on-chain en Lightning.
 - Sipke: Heren- en dameskleding, Grootzand 2. Bitcoin: on-chain en Lightning.
-- Zuivelhoeve: Kaas- en notenbar, Kruizebroederstr 44. Bitcoin: alleen Lightning.
+- Zuivelhoeve: Kaas- en notenbar, Kruizebroederstr 44. Bitcoin: Lightning (on-chain niet vermeld).
 
 ### Leeuwarden (6)
 
 - De Boer Vlees: Vlees groothandel, Castorweg 3. Bitcoin: on-chain en Lightning.
-- In De Brouwerij: Restaurant, Café, Hotel, Zaailand 94. Bitcoin: alleen Lightning.
+- In De Brouwerij: Restaurant, Café, Hotel, Zaailand 94. Bitcoin: Lightning (on-chain niet vermeld).
 - Comfrey Computers: Apple reparaties, Blokhuisplein 40. Bitcoin: on-chain en Lightning.
-- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: alleen Lightning.
-- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: alleen Lightning.
+- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: Lightning (on-chain niet vermeld).
+- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: Lightning (on-chain niet vermeld).
 - Winged-Dutchman Aero Service: Chartervluchten, Melkemastate 10. Bitcoin: on-chain en Lightning.
 
 ### Harlingen (2)
 
 - Hoek's Fish & Food: Viswinkel, Waddenpromenade 3. Bitcoin: on-chain en Lightning.
-- Het Proefdok: Café, Brouwerij, Nieuwe Willemskade 8. Bitcoin: alleen Lightning.
+- Het Proefdok: Café, Brouwerij, Nieuwe Willemskade 8. Bitcoin: Lightning (on-chain niet vermeld).
 
 ### Heerenveen (2)
 
@@ -114,7 +114,7 @@ Een vermelding betekent dat de locatie Bitcoin accepteert of heeft geaccepteerd;
 
 ### West-Terschelling (1)
 
-- Terschelling Bricks: Lego verhuur, W. Barentszstraat 3. Bitcoin: alleen Lightning.
+- Terschelling Bricks: Lego verhuur, W. Barentszstraat 3. Bitcoin: Lightning (on-chain niet vermeld).
 
 ### Workum (1)
 

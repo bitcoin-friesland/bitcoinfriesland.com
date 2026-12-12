@@ -89,15 +89,17 @@ Bitcoin Friesland organiseert en deelt laagdrempelige bijeenkomsten waar beginne
 
 ### Aankomend
 
-Vrijdag 11 december 2026, vanaf 19:30: Bitcoin Meeting in de Musykfabryk, Industrieweg 18-A in Heerenveen. Drankjes afrekenen met Bitcoin is mogelijk. Details: https://bitcoinfriesland.com/nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026
+Er is nog geen nieuwe datum bekend. We delen nieuwe meet-ups eerst in de Telegram-groep. https://t.me/bitcoinfriesland
 
 ### Afgelopen
+
+De Bitcoin Meeting in de Musykfabryk in Heerenveen stond gepland voor vrijdag 11 december 2026 om 19:30. Details: https://bitcoinfriesland.com/nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026
 
 NodeRunners Conference 2026 vond plaats op 19 september 2026 van 11:00 tot 18:00 in de Koepelgevangenis Arnhem, met talks en workshops over Bitcoin, mining, nodes en Nostr.
 
 De Bitcoin Friesland BBQ "Meat the Resistance" vond plaats op vrijdag 14 augustus 2026 op Vliegveld Drachten.
 
-De pagina toont ook het archief: 15 eerdere meetups en evenementen sinds maart 2025, onder meer in Sneek, Leeuwarden, Harlingen, Drachten en Heerenveen, plus de NodeRunners Conference in Arnhem. Nieuwe data verschijnen eerst in de Telegram-groep.
+De pagina toont ook het archief: 16 eerdere meetups en evenementen sinds maart 2025, onder meer in Sneek, Leeuwarden, Harlingen, Drachten en Heerenveen, plus de NodeRunners Conference in Arnhem. Nieuwe data verschijnen eerst in de Telegram-groep.
 
 Meedoen aan de community is gratis. Sommige evenementen hebben een eigen bijdrage, zoals € 25 in sats voor de BBQ van augustus 2026 en € 15 voor de Nieuwjaarsborrel van januari 2026.
 
@@ -107,13 +109,13 @@ Language: Dutch. Source: https://bitcoinfriesland.com/nl/map
 
 ## Bitcoin Kaart Friesland
 
-De Bitcoin Kaart helpt bezoekers locaties in Friesland te vinden waar Bitcoin of Lightning wordt geaccepteerd. De menselijke webpagina bevat de actuele lijst en praktische betaalinformatie.
+Onze lijst bevat 43 bedrijven in 20 Friese plaatsen, waarvan 14 in Sneek. De interactieve kaart van BTC Map kan andere locaties tonen.
 
 ### Gebruik
 
 - Zoek in de bedrijvenlijst op naam, plaats of type. Wis de zoekopdracht om alle bedrijven weer te zien.
 
-- Controleer op de kaart of in de tabel welke betaalmethode een locatie ondersteunt.
+- Bekijk welke betaalmethoden per bedrijf vermeld staan. Een ontbrekende vermelding sluit een betaalmethode niet uit.
 - Vraag bij twijfel vooraf aan de ondernemer of Bitcoinbetaling op dat moment mogelijk is.
 - Vermeld een ontbrekende of verouderde locatie bij Bitcoin Friesland zodat de lijst kan worden bijgewerkt.
 
@@ -131,33 +133,33 @@ Een vermelding betekent dat de locatie Bitcoin accepteert of heeft geaccepteerd;
 #### Sneek (14)
 
 - Copy To Print: Drukkerij, G. Adolfstraat 36-C. Bitcoin: on-chain en Lightning.
-- IJssalon Eatalia: IJssalon, Leeuwarderweg 1. Bitcoin: alleen Lightning.
-- Emjoy: Broodjeszaak, Grootzand 49. Bitcoin: alleen Lightning.
+- IJssalon Eatalia: IJssalon, Leeuwarderweg 1. Bitcoin: Lightning (on-chain niet vermeld).
+- Emjoy: Broodjeszaak, Grootzand 49. Bitcoin: Lightning (on-chain niet vermeld).
 - FlyFix: Telefoon reparaties, Oosterdijk 64. Bitcoin: on-chain en Lightning.
-- Draaiorgelman Marwan Fouwels: Straatmuzikant, Centrum (Zaterdagen). Bitcoin: alleen Lightning.
-- Jennies Tafel: Tafel verhuur, Jousterkade 2. Bitcoin: alleen Lightning.
+- Draaiorgelman Marwan Fouwels: Straatmuzikant, Centrum (Zaterdagen). Bitcoin: Lightning (on-chain niet vermeld).
+- Jennies Tafel: Tafel verhuur, Jousterkade 2. Bitcoin: Lightning (on-chain niet vermeld).
 - Libellien: Kapper, Scharnestraat 28. Bitcoin: on-chain en Lightning.
 - Lotus Bio Shop: Natuurvoedingswinkel, Singel 5. Bitcoin: on-chain en Lightning.
 - MiGems: Edelstenen, Kleinzand 151. Bitcoin: on-chain en Lightning.
 - NOP design: Woonaccessoires, Grootzand 45. Bitcoin: on-chain en Lightning.
-- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: alleen Lightning.
+- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: Lightning (on-chain niet vermeld).
 - Perron 28: Kapper, Schoonheidssalon, Willemstraat 28. Bitcoin: on-chain en Lightning.
 - Sipke: Heren- en dameskleding, Grootzand 2. Bitcoin: on-chain en Lightning.
-- Zuivelhoeve: Kaas- en notenbar, Kruizebroederstr 44. Bitcoin: alleen Lightning.
+- Zuivelhoeve: Kaas- en notenbar, Kruizebroederstr 44. Bitcoin: Lightning (on-chain niet vermeld).
 
 #### Leeuwarden (6)
 
 - De Boer Vlees: Vlees groothandel, Castorweg 3. Bitcoin: on-chain en Lightning.
-- In De Brouwerij: Restaurant, Café, Hotel, Zaailand 94. Bitcoin: alleen Lightning.
+- In De Brouwerij: Restaurant, Café, Hotel, Zaailand 94. Bitcoin: Lightning (on-chain niet vermeld).
 - Comfrey Computers: Apple reparaties, Blokhuisplein 40. Bitcoin: on-chain en Lightning.
-- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: alleen Lightning.
-- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: alleen Lightning.
+- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: Lightning (on-chain niet vermeld).
+- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: Lightning (on-chain niet vermeld).
 - Winged-Dutchman Aero Service: Chartervluchten, Melkemastate 10. Bitcoin: on-chain en Lightning.
 
 #### Harlingen (2)
 
 - Hoek's Fish & Food: Viswinkel, Waddenpromenade 3. Bitcoin: on-chain en Lightning.
-- Het Proefdok: Café, Brouwerij, Nieuwe Willemskade 8. Bitcoin: alleen Lightning.
+- Het Proefdok: Café, Brouwerij, Nieuwe Willemskade 8. Bitcoin: Lightning (on-chain niet vermeld).
 
 #### Heerenveen (2)
 
@@ -221,7 +223,7 @@ Een vermelding betekent dat de locatie Bitcoin accepteert of heeft geaccepteerd;
 
 #### West-Terschelling (1)
 
-- Terschelling Bricks: Lego verhuur, W. Barentszstraat 3. Bitcoin: alleen Lightning.
+- Terschelling Bricks: Lego verhuur, W. Barentszstraat 3. Bitcoin: Lightning (on-chain niet vermeld).
 
 #### Workum (1)
 
@@ -439,15 +441,17 @@ Bitcoin Friesland organises and shares approachable events where beginners, expe
 
 ### Upcoming
 
-Friday 11 December 2026, from 19:30: Bitcoin Meeting at the Musykfabryk, Industrieweg 18-A in Heerenveen. Drinks can be paid with Bitcoin. Details (in Dutch): https://bitcoinfriesland.com/nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026
+No new date has been announced. We share new meetups in the Telegram group first. https://t.me/bitcoinfriesland
 
 ### Past
+
+The Bitcoin Meeting at Musykfabryk in Heerenveen was scheduled for Friday 11 December 2026 at 19:30. Details (in Dutch): https://bitcoinfriesland.com/nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026
 
 NodeRunners Conference 2026 took place on 19 September 2026 from 11:00 to 18:00 at Koepelgevangenis Arnhem, with talks and workshops about Bitcoin, mining, nodes and Nostr.
 
 The Bitcoin Friesland BBQ "Meat the Resistance" took place on Friday 14 August 2026 at Vliegveld Drachten.
 
-The page also keeps the archive: 15 earlier meetups and events since March 2025, in places such as Sneek, Leeuwarden, Harlingen, Drachten and Heerenveen, plus the NodeRunners Conference in Arnhem. New dates appear in the Telegram group first.
+The page also keeps the archive: 16 earlier meetups and events since March 2025, in places such as Sneek, Leeuwarden, Harlingen, Drachten and Heerenveen, plus the NodeRunners Conference in Arnhem. New dates appear in the Telegram group first.
 
 Joining the community is free. Some events have their own contribution, such as EUR 25 in sats for the August 2026 BBQ and EUR 15 for the January 2026 New Year drinks.
 
@@ -457,13 +461,13 @@ Language: English. Source: https://bitcoinfriesland.com/en/map
 
 ## Bitcoin Map Friesland
 
-The Bitcoin Map helps visitors find places in Friesland where Bitcoin or Lightning is accepted. The human-readable web page contains the current list and practical payment information.
+Our directory lists 43 businesses in 20 Frisian towns, including 14 in Sneek. The interactive BTC Map may show different locations.
 
 ### How to use it
 
 - Search the business list by name, town or type. Clear the search to show every business again.
 
-- Check the map or table to see which payment method a location supports.
+- Check the payment methods listed for each business. Other methods may also be available.
 - When in doubt, ask the business in advance whether Bitcoin payment is currently available.
 - Tell Bitcoin Friesland about a missing or outdated location so the directory can be corrected.
 
@@ -481,33 +485,33 @@ A listing means that the location accepts or has accepted Bitcoin; it is not an 
 #### Sneek (14)
 
 - Copy To Print: Printing service, G. Adolfstraat 36-C. Bitcoin: on-chain and Lightning.
-- IJssalon Eatalia: Ice cream shop, Leeuwarderweg 1. Bitcoin: Lightning only.
-- Emjoy: Sandwich shop, Grootzand 49. Bitcoin: Lightning only.
+- IJssalon Eatalia: Ice cream shop, Leeuwarderweg 1. Bitcoin: Lightning (on-chain not listed).
+- Emjoy: Sandwich shop, Grootzand 49. Bitcoin: Lightning (on-chain not listed).
 - FlyFix: Phone repairs, Oosterdijk 64. Bitcoin: on-chain and Lightning.
-- Draaiorgelman Marwan Fouwels: Street musician, Center (Saturdays). Bitcoin: Lightning only.
-- Jennies Tafel: Table rental, Jousterkade 2. Bitcoin: Lightning only.
+- Draaiorgelman Marwan Fouwels: Street musician, Center (Saturdays). Bitcoin: Lightning (on-chain not listed).
+- Jennies Tafel: Table rental, Jousterkade 2. Bitcoin: Lightning (on-chain not listed).
 - Libellien: Hairdresser, Scharnestraat 28. Bitcoin: on-chain and Lightning.
 - Lotus Bio Shop: Natural foods shop, Singel 5. Bitcoin: on-chain and Lightning.
 - MiGems: Gemstones, Kleinzand 151. Bitcoin: on-chain and Lightning.
 - NOP design: Interior decorations, Grootzand 45. Bitcoin: on-chain and Lightning.
-- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: Lightning only.
+- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: Lightning (on-chain not listed).
 - Perron 28: Hairdresser, Beauty salon, Willemstraat 28. Bitcoin: on-chain and Lightning.
 - Sipke: Men's and women's clothing, Grootzand 2. Bitcoin: on-chain and Lightning.
-- Zuivelhoeve: Cheese and nut bar, Kruizebroederstr 44. Bitcoin: Lightning only.
+- Zuivelhoeve: Cheese and nut bar, Kruizebroederstr 44. Bitcoin: Lightning (on-chain not listed).
 
 #### Leeuwarden (6)
 
 - De Boer Vlees: Meat wholesaler, Castorweg 3. Bitcoin: on-chain and Lightning.
-- In De Brouwerij: Restaurant, Café, Hotel, Zaailand 94. Bitcoin: Lightning only.
+- In De Brouwerij: Restaurant, Café, Hotel, Zaailand 94. Bitcoin: Lightning (on-chain not listed).
 - Comfrey Computers: Apple repairs, Blokhuisplein 40. Bitcoin: on-chain and Lightning.
-- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: Lightning only.
-- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: Lightning only.
+- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: Lightning (on-chain not listed).
+- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: Lightning (on-chain not listed).
 - Winged-Dutchman Aero Service: Charter flights, Melkemastate 10. Bitcoin: on-chain and Lightning.
 
 #### Harlingen (2)
 
 - Hoek's Fish & Food: Seafood shop, Waddenpromenade 3-2. Bitcoin: on-chain and Lightning.
-- Het Proefdok: Cafe, Brewery, Nieuwe Willemskade 8. Bitcoin: Lightning only.
+- Het Proefdok: Cafe, Brewery, Nieuwe Willemskade 8. Bitcoin: Lightning (on-chain not listed).
 
 #### Heerenveen (2)
 
@@ -571,7 +575,7 @@ A listing means that the location accepts or has accepted Bitcoin; it is not an 
 
 #### West-Terschelling (1)
 
-- Terschelling Bricks: Lego rental, W. Barentszstraat 3. Bitcoin: Lightning only.
+- Terschelling Bricks: Lego rental, W. Barentszstraat 3. Bitcoin: Lightning (on-chain not listed).
 
 #### Workum (1)
 
@@ -789,15 +793,17 @@ Bitcoin Fryslân organisearret en dielt tagonklike gearkomsten dêr't begjinners
 
 ### Oankommend
 
-Freed 11 desimber 2026, fanôf 19:30: Bitcoin Meeting yn de Musykfabryk, Industrieweg 18-A yn It Hearrenfean. Drinken mei Bitcoin ôfrekkenje kin. Details (Nederlânsk): https://bitcoinfriesland.com/nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026
+Der is noch gjin nije datum bekend. Wy diele nije gearkomsten earst yn de Telegram-groep. https://t.me/bitcoinfriesland
 
 ### Ôfrûn
+
+De Bitcoin Meeting yn de Musykfabryk op It Hearrenfean stie pland foar freed 11 desimber 2026 om 19:30 oere. Details (Nederlânsk): https://bitcoinfriesland.com/nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026
 
 NodeRunners Conference 2026 wie op 19 septimber 2026 fan 11.00 oant 18.00 oere yn de Koepelgevangenis yn Arnhem, mei lêzingen en workshops oer Bitcoin, mining, nodes en Nostr.
 
 De Bitcoin Fryslân BBQ "Meat the Resistance" wie op freed 14 augustus 2026 op Vliegveld Drachten.
 
-De side hâldt ek it argyf by: 15 eardere gearkomsten en eveneminten sûnt maart 2025, ûnder oaren yn Snits, Ljouwert, Harns, Drachten en It Hearrenfean, plus de NodeRunners Conference yn Arnhem. Nije datums ferskine earst yn de Telegram-groep.
+De side hâldt ek it argyf by: 16 eardere gearkomsten en eveneminten sûnt maart 2025, ûnder oaren yn Snits, Ljouwert, Harns, Drachten en It Hearrenfean, plus de NodeRunners Conference yn Arnhem. Nije datums ferskine earst yn de Telegram-groep.
 
 Meidwaan oan de mienskip is fergees. Guon eveneminten hawwe in eigen bydrage, lykas € 25 yn sats foar de BBQ fan augustus 2026 en € 15 foar de Nijjiersborrel fan jannewaris 2026.
 
@@ -807,13 +813,13 @@ Language: Frisian. Source: https://bitcoinfriesland.com/fy/map
 
 ## Bitcoinkaart Fryslân
 
-De Bitcoinkaart helpt besikers om plakken yn Fryslân te finen dêr't Bitcoin of Lightning akseptearre wurdt. De gewoane webside befettet de aktuele list en praktyske betelynformaasje.
+Us list befettet 43 bedriuwen yn 20 Fryske plakken, wêrfan 14 yn Snits. Op de ynteraktive kaart fan BTC Map kinne oare lokaasjes stean.
 
 ### Gebrûk
 
 - Sykje yn de bedriuwelist op namme, plak of type. Wiskje de sykterm om alle bedriuwen wer te sjen.
 
-- Sjoch op de kaart of yn de tabel hokker betelmetoade in lokaasje stipet.
+- Sjoch hokker betelmetoaden by elk bedriuw neamd wurde. Oare betelmetoaden kinne ek mooglik wêze.
 - Freegje by twifel foarôf oan de ûndernimmer oft beteljen mei Bitcoin op dat stuit mooglik is.
 - Meld in ûntbrekkende of ferâldere lokaasje by Bitcoin Fryslân, sadat de list bywurke wurde kin.
 
@@ -831,27 +837,27 @@ In fermelding betsjut dat de lokaasje Bitcoin akseptearret of akseptearre hat; i
 #### Snits (14)
 
 - Copy To Print: Drukkerij, G. Adolfstraat 36-C. Bitcoin: on-chain en Lightning.
-- IJssalon Eatalia: Iissalon, Leeuwarderweg 1. Bitcoin: allinnich Lightning.
-- Emjoy: Broadsjesaak, Grootzand 49. Bitcoin: allinnich Lightning.
+- IJssalon Eatalia: Iissalon, Leeuwarderweg 1. Bitcoin: Lightning (on-chain net fermeld).
+- Emjoy: Broadsjesaak, Grootzand 49. Bitcoin: Lightning (on-chain net fermeld).
 - FlyFix: Tillefoanreparaasjes, Oosterdijk 64. Bitcoin: on-chain en Lightning.
-- Draaiorgelman Marwan Fouwels: Strjitmuzikant, Sintrum (Saterdeis). Bitcoin: allinnich Lightning.
-- Jennies Tafel: Tafelferhier, Jousterkade 2. Bitcoin: allinnich Lightning.
+- Draaiorgelman Marwan Fouwels: Strjitmuzikant, Sintrum (Saterdeis). Bitcoin: Lightning (on-chain net fermeld).
+- Jennies Tafel: Tafelferhier, Jousterkade 2. Bitcoin: Lightning (on-chain net fermeld).
 - Libellien: Kapper, Scharnestraat 28. Bitcoin: on-chain en Lightning.
 - Lotus Bio Shop: Natuerfiedingswinkel, Singel 5. Bitcoin: on-chain en Lightning.
 - MiGems: Edelstiennen, Kleinzand 151. Bitcoin: on-chain en Lightning.
 - NOP design: Wenaccessoires, Grootzand 45. Bitcoin: on-chain en Lightning.
-- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: allinnich Lightning.
+- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: Lightning (on-chain net fermeld).
 - Perron 28: Kapper, Skientmesalon, Willemstraat 28. Bitcoin: on-chain en Lightning.
 - Sipke: Heare- en damesklean, Grootzand 2. Bitcoin: on-chain en Lightning.
-- Zuivelhoeve: Tsiis- en notebar, Kruizebroederstr 44. Bitcoin: allinnich Lightning.
+- Zuivelhoeve: Tsiis- en notebar, Kruizebroederstr 44. Bitcoin: Lightning (on-chain net fermeld).
 
 #### Ljouwert (6)
 
 - De Boer Vlees: Fleisgruthannel, Castorweg 3. Bitcoin: on-chain en Lightning.
-- In De Brouwerij: Restaurant, Kafee, Hotel, Zaailand 94. Bitcoin: allinnich Lightning.
+- In De Brouwerij: Restaurant, Kafee, Hotel, Zaailand 94. Bitcoin: Lightning (on-chain net fermeld).
 - Comfrey Computers: Apple reparaasjes, Blokhuisplein 40. Bitcoin: on-chain en Lightning.
-- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: allinnich Lightning.
-- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: allinnich Lightning.
+- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: Lightning (on-chain net fermeld).
+- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: Lightning (on-chain net fermeld).
 - Winged-Dutchman Aero Service: Charterflechten, Melkemastate 10. Bitcoin: on-chain en Lightning.
 
 #### De Hommerts (2)
@@ -867,7 +873,7 @@ In fermelding betsjut dat de lokaasje Bitcoin akseptearret of akseptearre hat; i
 #### Harns (2)
 
 - Hoek's Fish & Food: Fiskwinkel, Waddenpromenade 3-2. Bitcoin: on-chain en Lightning.
-- Het Proefdok: Kafee, Brouwerij, Nieuwe Willemskade 8. Bitcoin: allinnich Lightning.
+- Het Proefdok: Kafee, Brouwerij, Nieuwe Willemskade 8. Bitcoin: Lightning (on-chain net fermeld).
 
 #### It Hearrenfean (2)
 
@@ -929,7 +935,7 @@ In fermelding betsjut dat de lokaasje Bitcoin akseptearret of akseptearre hat; i
 
 #### West Skylge (1)
 
-- Terschelling Bricks: Lego ferhier, W. Barentszstraat 3. Bitcoin: allinnich Lightning.
+- Terschelling Bricks: Lego ferhier, W. Barentszstraat 3. Bitcoin: Lightning (on-chain net fermeld).
 
 <!-- businesses:end -->
 
@@ -1224,15 +1230,13 @@ Language: Dutch. Source: https://bitcoinfriesland.com/nl/evenementen/bitcoin-mee
 
 ## Bitcoin Meeting in Heerenveen, vrijdag 11 december 2026
 
-Aankomende meetup van Bitcoin Friesland.
+Afgelopen evenement van Bitcoin Friesland. Dit is de oorspronkelijke aankondiging in het archief.
 
 - Datum: vrijdag 11 december 2026, vanaf 19:30 uur.
 - Locatie: Musykfabryk, Industrieweg 18-A, 8444 AS Heerenveen (Friesland).
-- Voor wie: iedereen is welkom, ook als je net begint met Bitcoin.
-- Betalen: drankjes afrekenen met Bitcoin is mogelijk.
-- Aanmelden: niet verplicht. Laat in de Telegram-groep weten dat je komt: https://t.me/bitcoinfriesland
-
-Op de poster staat geen toegangsprijs en geen programma. Kijk voor wijzigingen in de Telegram-groep.
+- Voor wie: beginners en ervaren Bitcoiners uit de regio.
+- Betalen: volgens de aankondiging kon je drankjes met bitcoin afrekenen.
+- Nieuwe data: https://t.me/bitcoinfriesland
 
 - Evenementpagina: https://bitcoinfriesland.com/nl/evenementen/bitcoin-meeting-heerenveen-11-december-2026
 - Alle meet-ups: https://bitcoinfriesland.com/nl/meetings

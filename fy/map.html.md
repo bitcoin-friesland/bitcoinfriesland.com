@@ -1,12 +1,12 @@
 # Bitcoinkaart Fryslân
 
-De Bitcoinkaart helpt besikers om plakken yn Fryslân te finen dêr't Bitcoin of Lightning akseptearre wurdt. De gewoane webside befettet de aktuele list en praktyske betelynformaasje.
+Us list befettet 43 bedriuwen yn 20 Fryske plakken, wêrfan 14 yn Snits. Op de ynteraktive kaart fan BTC Map kinne oare lokaasjes stean.
 
 ## Gebrûk
 
 - Sykje yn de bedriuwelist op namme, plak of type. Wiskje de sykterm om alle bedriuwen wer te sjen.
 
-- Sjoch op de kaart of yn de tabel hokker betelmetoade in lokaasje stipet.
+- Sjoch hokker betelmetoaden by elk bedriuw neamd wurde. Oare betelmetoaden kinne ek mooglik wêze.
 - Freegje by twifel foarôf oan de ûndernimmer oft beteljen mei Bitcoin op dat stuit mooglik is.
 - Meld in ûntbrekkende of ferâldere lokaasje by Bitcoin Fryslân, sadat de list bywurke wurde kin.
 
@@ -24,27 +24,27 @@ In fermelding betsjut dat de lokaasje Bitcoin akseptearret of akseptearre hat; i
 ### Snits (14)
 
 - Copy To Print: Drukkerij, G. Adolfstraat 36-C. Bitcoin: on-chain en Lightning.
-- IJssalon Eatalia: Iissalon, Leeuwarderweg 1. Bitcoin: allinnich Lightning.
-- Emjoy: Broadsjesaak, Grootzand 49. Bitcoin: allinnich Lightning.
+- IJssalon Eatalia: Iissalon, Leeuwarderweg 1. Bitcoin: Lightning (on-chain net fermeld).
+- Emjoy: Broadsjesaak, Grootzand 49. Bitcoin: Lightning (on-chain net fermeld).
 - FlyFix: Tillefoanreparaasjes, Oosterdijk 64. Bitcoin: on-chain en Lightning.
-- Draaiorgelman Marwan Fouwels: Strjitmuzikant, Sintrum (Saterdeis). Bitcoin: allinnich Lightning.
-- Jennies Tafel: Tafelferhier, Jousterkade 2. Bitcoin: allinnich Lightning.
+- Draaiorgelman Marwan Fouwels: Strjitmuzikant, Sintrum (Saterdeis). Bitcoin: Lightning (on-chain net fermeld).
+- Jennies Tafel: Tafelferhier, Jousterkade 2. Bitcoin: Lightning (on-chain net fermeld).
 - Libellien: Kapper, Scharnestraat 28. Bitcoin: on-chain en Lightning.
 - Lotus Bio Shop: Natuerfiedingswinkel, Singel 5. Bitcoin: on-chain en Lightning.
 - MiGems: Edelstiennen, Kleinzand 151. Bitcoin: on-chain en Lightning.
 - NOP design: Wenaccessoires, Grootzand 45. Bitcoin: on-chain en Lightning.
-- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: allinnich Lightning.
+- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: Lightning (on-chain net fermeld).
 - Perron 28: Kapper, Skientmesalon, Willemstraat 28. Bitcoin: on-chain en Lightning.
 - Sipke: Heare- en damesklean, Grootzand 2. Bitcoin: on-chain en Lightning.
-- Zuivelhoeve: Tsiis- en notebar, Kruizebroederstr 44. Bitcoin: allinnich Lightning.
+- Zuivelhoeve: Tsiis- en notebar, Kruizebroederstr 44. Bitcoin: Lightning (on-chain net fermeld).
 
 ### Ljouwert (6)
 
 - De Boer Vlees: Fleisgruthannel, Castorweg 3. Bitcoin: on-chain en Lightning.
-- In De Brouwerij: Restaurant, Kafee, Hotel, Zaailand 94. Bitcoin: allinnich Lightning.
+- In De Brouwerij: Restaurant, Kafee, Hotel, Zaailand 94. Bitcoin: Lightning (on-chain net fermeld).
 - Comfrey Computers: Apple reparaasjes, Blokhuisplein 40. Bitcoin: on-chain en Lightning.
-- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: allinnich Lightning.
-- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: allinnich Lightning.
+- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: Lightning (on-chain net fermeld).
+- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: Lightning (on-chain net fermeld).
 - Winged-Dutchman Aero Service: Charterflechten, Melkemastate 10. Bitcoin: on-chain en Lightning.
 
 ### De Hommerts (2)
@@ -60,7 +60,7 @@ In fermelding betsjut dat de lokaasje Bitcoin akseptearret of akseptearre hat; i
 ### Harns (2)
 
 - Hoek's Fish & Food: Fiskwinkel, Waddenpromenade 3-2. Bitcoin: on-chain en Lightning.
-- Het Proefdok: Kafee, Brouwerij, Nieuwe Willemskade 8. Bitcoin: allinnich Lightning.
+- Het Proefdok: Kafee, Brouwerij, Nieuwe Willemskade 8. Bitcoin: Lightning (on-chain net fermeld).
 
 ### It Hearrenfean (2)
 
@@ -122,6 +122,6 @@ In fermelding betsjut dat de lokaasje Bitcoin akseptearret of akseptearre hat; i
 
 ### West Skylge (1)
 
-- Terschelling Bricks: Lego ferhier, W. Barentszstraat 3. Bitcoin: allinnich Lightning.
+- Terschelling Bricks: Lego ferhier, W. Barentszstraat 3. Bitcoin: Lightning (on-chain net fermeld).
 
 <!-- businesses:end -->
