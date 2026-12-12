@@ -961,6 +961,13 @@ Search Console had five weeks of data, so this round follows the numbers instead
 - Smaller screens can load lighter versions of the five meetup posters. The business search box stays in view when you scroll across the table.
 - The header fits 320-pixel screens without pushing the menu off the edge.
 
+## Round 50: Small search wins (December 2026)
+
+- Every page now names the X account in its share data (`twitter:site`), so posts on X credit @bitcoinfryslan.
+- Every page points feed readers to the RSS feed of the guides, not only the news page.
+- `llms.txt` says when it was last updated.
+- Not added after review: `rel="llms"` link tags. They are not a registered link relation; the existing `rel="describedby"` link already points AI tools to `llms.txt`.
+
 ## Maintenance notes
 ### README refresh - 18 November 2026
 - The README now opens with the logo, live links and screenshots of the homepage (desktop and phone) and the map page, stored in `docs/img/`.
