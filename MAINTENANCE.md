@@ -104,7 +104,9 @@ Events in structured data (decided in #21): an `Event` object only belongs on a 
 
 Map summary for AI assistants: `nl|en|fy/map.html.md` end with a generated list of every business by town (between the `businesses:start` and `businesses:end` comments). After any change to the business table run `node maintain-map-md.cjs` and then `node maintain-llms-full.cjs`; the audit fails when the list is stale. Town names in the Frisian table must be Frisian (Ljouwert, Snits, Twellingea), or the list splits one town in two.
 
-Markdown versions exist for the core pages, the sats calculator (three languages), the four Dutch guides and the upcoming event page. The guide files are the full article text: update `nl/blog/<slug>.html.md` when you edit a guide. `maintain-llms-full.cjs` lists which files go into `llms-full.txt`; add a new guide or event there.
+Use `data-listed="yes"` for a recorded BTC Map listing or payment method and `data-listed="unknown"` when it is not listed. Keep the localized cell text in sync. Only change the verification date after a real check. The directory can differ from the embedded map.
+
+Markdown versions exist for the core pages, the sats calculator (three languages), the four Dutch guides and the Heerenveen event archive. The guide files are the full article text: update `nl/blog/<slug>.html.md` when you edit a guide. `maintain-llms-full.cjs` lists which files go into `llms-full.txt`; add a new guide or event there.
 
 Search data (first review 10 November 2026, 28 days): most impressions go to `/nl/what-is-bitcoin` ("wat is bitcoin", "bitcoin uitleg", "hoe werkt bitcoin", position about 83) and `/en/sats-calculator` ("sats calculator", "1000 sats", position about 37); the homepages rank around position 2 for the brand. Round 48 extended those two pages. Compare again after 28 days before changing them further.
 

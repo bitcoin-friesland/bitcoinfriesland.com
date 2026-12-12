@@ -1,12 +1,12 @@
 # Bitcoin Map Friesland
 
-The Bitcoin Map helps visitors find places in Friesland where Bitcoin or Lightning is accepted. The human-readable web page contains the current list and practical payment information.
+Our directory lists 43 businesses in 20 Frisian towns, including 14 in Sneek. The interactive BTC Map may show different locations.
 
 ## How to use it
 
 - Search the business list by name, town or type. Clear the search to show every business again.
 
-- Check the map or table to see which payment method a location supports.
+- Check the payment methods listed for each business. Other methods may also be available.
 - When in doubt, ask the business in advance whether Bitcoin payment is currently available.
 - Tell Bitcoin Friesland about a missing or outdated location so the directory can be corrected.
 
@@ -24,33 +24,33 @@ A listing means that the location accepts or has accepted Bitcoin; it is not an 
 ### Sneek (14)
 
 - Copy To Print: Printing service, G. Adolfstraat 36-C. Bitcoin: on-chain and Lightning.
-- IJssalon Eatalia: Ice cream shop, Leeuwarderweg 1. Bitcoin: Lightning only.
-- Emjoy: Sandwich shop, Grootzand 49. Bitcoin: Lightning only.
+- IJssalon Eatalia: Ice cream shop, Leeuwarderweg 1. Bitcoin: Lightning (on-chain not listed).
+- Emjoy: Sandwich shop, Grootzand 49. Bitcoin: Lightning (on-chain not listed).
 - FlyFix: Phone repairs, Oosterdijk 64. Bitcoin: on-chain and Lightning.
-- Draaiorgelman Marwan Fouwels: Street musician, Center (Saturdays). Bitcoin: Lightning only.
-- Jennies Tafel: Table rental, Jousterkade 2. Bitcoin: Lightning only.
+- Draaiorgelman Marwan Fouwels: Street musician, Center (Saturdays). Bitcoin: Lightning (on-chain not listed).
+- Jennies Tafel: Table rental, Jousterkade 2. Bitcoin: Lightning (on-chain not listed).
 - Libellien: Hairdresser, Scharnestraat 28. Bitcoin: on-chain and Lightning.
 - Lotus Bio Shop: Natural foods shop, Singel 5. Bitcoin: on-chain and Lightning.
 - MiGems: Gemstones, Kleinzand 151. Bitcoin: on-chain and Lightning.
 - NOP design: Interior decorations, Grootzand 45. Bitcoin: on-chain and Lightning.
-- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: Lightning only.
+- by OAK: Restaurant, Sint Antoniusplein 34. Bitcoin: Lightning (on-chain not listed).
 - Perron 28: Hairdresser, Beauty salon, Willemstraat 28. Bitcoin: on-chain and Lightning.
 - Sipke: Men's and women's clothing, Grootzand 2. Bitcoin: on-chain and Lightning.
-- Zuivelhoeve: Cheese and nut bar, Kruizebroederstr 44. Bitcoin: Lightning only.
+- Zuivelhoeve: Cheese and nut bar, Kruizebroederstr 44. Bitcoin: Lightning (on-chain not listed).
 
 ### Leeuwarden (6)
 
 - De Boer Vlees: Meat wholesaler, Castorweg 3. Bitcoin: on-chain and Lightning.
-- In De Brouwerij: Restaurant, Café, Hotel, Zaailand 94. Bitcoin: Lightning only.
+- In De Brouwerij: Restaurant, Café, Hotel, Zaailand 94. Bitcoin: Lightning (on-chain not listed).
 - Comfrey Computers: Apple repairs, Blokhuisplein 40. Bitcoin: on-chain and Lightning.
-- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: Lightning only.
-- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: Lightning only.
+- SPAR city: Supermarkt, Wirdumerdijk 7. Bitcoin: Lightning (on-chain not listed).
+- Unia 12: Restaurant, Uniabuurt 12. Bitcoin: Lightning (on-chain not listed).
 - Winged-Dutchman Aero Service: Charter flights, Melkemastate 10. Bitcoin: on-chain and Lightning.
 
 ### Harlingen (2)
 
 - Hoek's Fish & Food: Seafood shop, Waddenpromenade 3-2. Bitcoin: on-chain and Lightning.
-- Het Proefdok: Cafe, Brewery, Nieuwe Willemskade 8. Bitcoin: Lightning only.
+- Het Proefdok: Cafe, Brewery, Nieuwe Willemskade 8. Bitcoin: Lightning (on-chain not listed).
 
 ### Heerenveen (2)
 
@@ -114,7 +114,7 @@ A listing means that the location accepts or has accepted Bitcoin; it is not an 
 
 ### West-Terschelling (1)
 
-- Terschelling Bricks: Lego rental, W. Barentszstraat 3. Bitcoin: Lightning only.
+- Terschelling Bricks: Lego rental, W. Barentszstraat 3. Bitcoin: Lightning (on-chain not listed).
 
 ### Workum (1)
 
