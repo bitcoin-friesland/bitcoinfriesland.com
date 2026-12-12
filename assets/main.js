@@ -289,8 +289,9 @@ function sortTable(columnIndex, tableId = 'businessTable') {
 
 // Initialize sortable tables when DOM is loaded
 document.addEventListener('DOMContentLoaded', function() {
-  // Add sort indicators to table headers
-  const tables = document.querySelectorAll('table');
+  // Only tables that opt in with data-sortable get sort controls (the map table).
+  // Other tables (the sats amounts table) stay static, so no header promises an action.
+  const tables = document.querySelectorAll('table[data-sortable][id]');
   tables.forEach(table => {
     const headers = table.querySelectorAll('th');
     var sortLabels = { nl: 'Sorteer op', en: 'Sort by', fy: 'Sortearje op' };
@@ -730,8 +731,16 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   // "Common amounts" table below the calculator: every row shows its value in euro and dollar.
+  var tableCaption = document.querySelector('[data-table-caption]');
+  var satsNote = document.querySelector('[data-sats-note]');
   function fillTable() {
     if (!prices) return;
+    if (tableCaption) {
+      tableCaption.textContent = tableCaption.getAttribute('data-text-live')
+        .replace('{source}', prices.source)
+        .replace('{time}', new Date(prices.time).toLocaleTimeString(locale, { hour: '2-digit', minute: '2-digit' }));
+    }
+    if (satsNote) satsNote.hidden = false;
     function fiat(code, value) {
       var digits = value < 0.01 ? 5 : value < 1 ? 4 : 2;
       return new Intl.NumberFormat(locale, { style: 'currency', currency: code, minimumFractionDigits: digits, maximumFractionDigits: digits }).format(value);
@@ -748,6 +757,25 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   }
 
+  // No valid price: never leave old euro/dollar values under a "live" label.
+  // The bitcoin columns are static and stay visible.
+  function clearTable() {
+    document.querySelectorAll('[data-sats-row] [data-cell]').forEach(function(cell) { cell.textContent = '–'; });
+    document.querySelectorAll('[data-sats-per]').forEach(function(el) { el.textContent = '–'; });
+    if (satsNote) satsNote.hidden = true;
+    if (tableCaption) tableCaption.textContent = tableCaption.getAttribute('data-text-error');
+  }
+
+  // A price is only usable when it is a finite number above zero. Zero, negative,
+  // missing or text values from a provider count as a failed response.
+  function validPrice(value) {
+    return typeof value === 'number' && isFinite(value) && value > 0;
+  }
+  function checkedPrices(eur, usd, source) {
+    if (!validPrice(eur) || !validPrice(usd)) throw new Error('invalid price');
+    return { EUR: eur, USD: usd, time: Date.now(), source: source };
+  }
+
   function fetchJson(url) {
     var controller = typeof AbortController === 'function' ? new AbortController() : null;
     var timer = controller ? setTimeout(function() { controller.abort(); }, 8000) : null;
@@ -758,19 +786,22 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   }
 
+  var loadCount = 0;
   function loadPrices() {
+    var current = ++loadCount; // an older, slower request never overwrites a newer one
     root.classList.add('is-loading');
     return fetchJson('https://mempool.space/api/v1/prices')
       .then(function(data) {
-        if (!data.EUR || !data.USD) throw new Error('missing price');
-        return { EUR: data.EUR, USD: data.USD, time: Date.now() };
+        return checkedPrices(data && data.EUR, data && data.USD, 'mempool.space');
       })
       .catch(function() {
         return fetchJson('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=eur,usd').then(function(data) {
-          return { EUR: data.bitcoin.eur, USD: data.bitcoin.usd, time: Date.now() };
+          var btc = data && data.bitcoin;
+          return checkedPrices(btc && btc.eur, btc && btc.usd, 'CoinGecko');
         });
       })
       .then(function(result) {
+        if (current !== loadCount) return;
         prices = result;
         root.classList.remove('is-error');
         showPrice();
@@ -778,12 +809,16 @@ document.addEventListener('DOMContentLoaded', function() {
         fillTable();
       })
       .catch(function() {
+        if (current !== loadCount) return;
+        prices = null;
         root.classList.add('is-error');
         priceLine.textContent = root.getAttribute('data-text-error');
         if (rateLine) rateLine.textContent = '';
+        recalculate();
+        clearTable();
       })
       .then(function() {
-        root.classList.remove('is-loading');
+        if (current === loadCount) root.classList.remove('is-loading');
       });
   }
 
@@ -950,18 +985,18 @@ document.addEventListener('DOMContentLoaded', function() {
 // note box simply stays hidden and the card still works as a follow link.
 (function() {
   document.querySelectorAll('[data-copy]').forEach(function(button) {
+    // Read the default label once, so a second quick click can never store "Copied!" as the default.
+    var label = button.querySelector('span');
+    var original = label ? label.textContent : '';
+    var resetTimer = null;
     button.addEventListener('click', function() {
-      var value = button.getAttribute('data-copy');
-      var label = button.querySelector('span');
-      var original = label ? label.textContent : '';
-      function done() {
+      if (!navigator.clipboard || !navigator.clipboard.writeText) return;
+      navigator.clipboard.writeText(button.getAttribute('data-copy')).then(function() {
         if (!label) return;
         label.textContent = button.getAttribute('data-copied-text') || original;
-        setTimeout(function() { label.textContent = original; }, 2000);
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(value).then(done).catch(function() {});
-      }
+        clearTimeout(resetTimer);
+        resetTimer = setTimeout(function() { label.textContent = original; resetTimer = null; }, 2000);
+      }).catch(function() {}); // a failed copy never shows "Copied!"
     });
   });
 

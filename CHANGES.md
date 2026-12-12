@@ -968,6 +968,18 @@ Search Console had five weeks of data, so this round follows the numbers instead
 - `llms.txt` says when it was last updated.
 - Not added after review: `rel="llms"` link tags. They are not a registered link relation; the existing `rel="describedby"` link already points AI tools to `llms.txt`.
 
+## Round 51: Calculator and small bug fixes (December 2026)
+
+Five bugs from the independent QA of November (issues #29 to #33):
+
+- **Printing works without scrolling first (#29).** Cards that fade in on scroll were invisible in print and "Save as PDF" until you had scrolled past them. Print now always shows every card. The scroll animation on screen is unchanged.
+- **The calculator table never shows old prices as live (#30).** If both price sources fail, the euro and dollar columns show "–", the "1 euro is about ... sats" line hides, and the caption says the price is unavailable. The bitcoin columns stay. When a price comes back, everything fills in again.
+- **The table names the real source (#30).** The caption says "via mempool.space" or "via CoinGecko", depending on which one answered, with the time of the update.
+- **Broken prices are rejected (#33).** A price of zero, below zero, text or missing counts as a failed answer. Before, a zero price showed "1 euro is about ∞ sats".
+- **No fake sort buttons on the calculator table (#31).** Only tables marked `data-sortable` (the map table) get clickable headers.
+- **The copy button always goes back to its label (#32).** Two quick clicks on "Kopieer npub" left it stuck on "Gekopieerd!".
+- 33 new browser tests in `supporter-flow.test.cjs` cover these cases in nl, en and fy, with made-up price answers. No live price service is contacted.
+
 ## Maintenance notes
 ### README refresh - 18 November 2026
 - The README now opens with the logo, live links and screenshots of the homepage (desktop and phone) and the map page, stored in `docs/img/`.

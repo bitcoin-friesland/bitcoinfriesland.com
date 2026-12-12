@@ -14,7 +14,7 @@
 - Toggles language dropdown (`#language-dropdown`) and mobile menu (`#mobile-menu`), keeps their expanded state and controls accessible in the page language, prevents the two menus from overlapping, and closes them with outside clicks or Escape.
 - Adds accessible FAQ accordion toggling (show/hide content, answer relationships, expanded state and arrow rotation) where used.
 - Caches the header and updates its shadow only when crossing the top-of-page boundary, using a passive scroll listener.
-- Makes tables sortable by clicking headers or using Enter/Space (adds localized accessible labels, `.sort-indicator` spans and `aria-sort` on DOMContentLoaded; first use sorts ascending and respects the page language).
+- Makes tables that opt in with `data-sortable` (only the map's `#businessTable`) sortable by clicking headers or using Enter/Space (adds localized accessible labels, `.sort-indicator` spans and `aria-sort` on DOMContentLoaded; first use sorts ascending and respects the page language).
 - Live widgets: footer block height, live bitcoin supply, sats calculator with its amounts table, quote of the day, Nostr latest note, copy buttons, the meetup "Lees meer" toggle, dated notices (`data-hide-after`), reading progress and back-to-top (see DESIGN.md section 5). All degrade silently without network.
 - For a new meetup, the homepage strip can use `data-hide-after` with the local UTC offset. Remove the strip in all three languages when archiving the event so crawlers also see the change.
 - The supporter signup popup code is dormant: the programme is "in preparation" and no page contains the popup trigger. The generic form's waitlist/feedback choice is what visitors use.

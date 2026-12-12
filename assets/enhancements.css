@@ -639,6 +639,10 @@ a.border-bitcoin-orange:hover { background-color: var(--bf-orange); color: #ffff
   transition: opacity .5s cubic-bezier(.2,.8,.2,1), translate .5s cubic-bezier(.2,.8,.2,1) !important;
 }
 .bf-reveal.in { opacity: 1; translate: 0 0; }
+/* Print and "Save as PDF" show every card, also the ones the visitor never scrolled to. */
+@media print {
+  .bf-reveal { opacity: 1 !important; translate: none !important; transition: none !important; }
+}
 
 /* ============================================================
    v5 — hero upgrade + Signal integration styles
