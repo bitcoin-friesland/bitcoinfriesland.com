@@ -9,7 +9,7 @@
     <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/styles.css">
-    <link rel="stylesheet" href="../assets/enhancements.css?v=20261212b">
+    <link rel="stylesheet" href="../assets/enhancements.css?v=20261212c">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="icon" href="/assets/images/icon-32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="/assets/images/icon-192.png" type="image/png" sizes="192x192">
@@ -178,7 +178,7 @@
   ]
 }
     </script>
-    <script defer src="../assets/main.js?v=20261110a"></script>
+    <script defer src="../assets/main.js?v=20261212a"></script>
 </head>
   <body class="st">
     <a class="bf-skip-link" href="#main-content">Daliks nei de ynhâld</a>
@@ -312,7 +312,7 @@
           </div>
           <p class="st-calc-btc" id="sats-btc" data-btc-line></p>
           <div class="st-calc-chips"><span>Besykje:</span><button type="button" class="st-chip" data-sats="1000">1.000 sats</button><button type="button" class="st-chip" data-sats="21000">21.000 sats</button><button type="button" class="st-chip" data-sats="100000">100.000 sats</button><button type="button" class="st-chip st-chip--fiat" data-fiat="5">5</button><button type="button" class="st-chip st-chip--fiat" data-fiat="21">21</button><button type="button" class="st-chip st-chip--fiat" data-fiat="100">100</button></div>
-          <p class="st-fine">Yndikaasje op basis fan de aktuele koers fia mempool.space. Tsjin de tiid dat jo dit lêze, is de koers alwer oars. Gjin finansjeel advys.</p>
+          <p class="st-fine">Yndikaasje op basis fan de aktuele koers fia mempool.space (of CoinGecko as reserve). Tsjin de tiid dat jo dit lêze, is de koers alwer oars. Gjin finansjeel advys.</p>
         </div>
         <noscript><p class="st-note">Foar dizze rekkener is JavaScript nedich.</p></noscript>
       </div>
@@ -322,7 +322,7 @@
         <div class="st-section-head"><h2 id="amounts-title">Faak brûkte bedraggen</h2><p class="st-lede">Wat is 50, 1.000 of 21.000 sats wurdich? De tabel rekkenet mei mei de live koers.</p></div>
         <div class="st-table-wrap">
           <table class="st-table">
-            <caption>Live koers fia mempool.space. Sûnder JavaScript sjogge jo allinnich de bitcoin-bedraggen.</caption>
+            <caption data-table-caption data-text-live="Live koers fia {source}, bywurke om {time}." data-text-error="De koers is no net beskikber. Dêrom steane hjir eefkes gjin euro- en dollarbedraggen.">Live koers fia mempool.space. Sûnder JavaScript sjogge jo allinnich de bitcoin-bedraggen.</caption>
             <thead><tr><th scope="col">Sats</th><th scope="col" class="st-col-btc">Bitcoin</th><th scope="col">Euro</th><th scope="col">Dollar</th></tr></thead>
             <tbody>
               <tr data-sats-row="1"><td>1</td><td class="st-col-btc">0,00000001</td><td data-cell="EUR">…</td><td data-cell="USD">…</td></tr>
@@ -336,7 +336,7 @@
             </tbody>
           </table>
         </div>
-        <p class="st-table-note">Op dit stuit is 1 euro sawat <strong data-sats-per="EUR">…</strong> sats en 1 dollar sawat <strong data-sats-per="USD">…</strong> sats.</p>
+        <p class="st-table-note" data-sats-note>Op dit stuit is 1 euro sawat <strong data-sats-per="EUR">…</strong> sats en 1 dollar sawat <strong data-sats-per="USD">…</strong> sats.</p>
       </div>
     </section>
     <section class="st-section" aria-labelledby="know-title">

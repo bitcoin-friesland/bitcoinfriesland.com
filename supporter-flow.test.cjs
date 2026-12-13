@@ -14,13 +14,22 @@ before(async () => {
 });
 after(async () => { if (browser) await browser.close(); });
 
-async function openPage(t, pathname, javaScriptEnabled = true) {
+// `api` maps an external URL prefix to a handler that returns a synthetic response
+// (or null to fail). Live price providers are never contacted.
+async function openPage(t, pathname, javaScriptEnabled = true, api = {}, setup = null) {
   const page = await browser.newPage({ viewport: { width: 390, height: 844 }, javaScriptEnabled });
   page.setDefaultTimeout(5000);
   t.after(() => page.close());
+  if (setup) await setup(page);
   // All requests stay in this fixture. No personal data reaches a live service.
   await page.route('**/*', async (route) => {
     const url = new URL(route.request().url());
+    const prefix = Object.keys(api).find(key => route.request().url().startsWith(key));
+    if (prefix) {
+      const body = api[prefix]();
+      if (body === null) return route.abort();
+      return route.fulfill({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: JSON.stringify(body) });
+    }
     if (url.origin !== 'https://fixture.test' || route.request().method() !== 'GET') return route.abort();
     const file = path.resolve(__dirname, '.' + url.pathname);
     if (!file.startsWith(__dirname + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) return route.abort();
@@ -224,5 +233,157 @@ for (const language of ['nl', 'en', 'fy']) {
     assert.equal(payload.email, 'supporter@example.invalid');
     assert.equal(payload.payment_currency, 'sats');
     assert.ok(payload.submitted_at);
+  });
+}
+
+// QA regressions for issues #29 to #33.
+const MEMPOOL = 'https://mempool.space/api/v1/prices';
+const COINGECKO = 'https://api.coingecko.com/api/v3/simple/price';
+
+async function calculatorState(page) {
+  return page.evaluate(() => ({
+    error: document.querySelector('[data-sats-calculator]').classList.contains('is-error'),
+    loading: document.querySelector('[data-sats-calculator]').classList.contains('is-loading'),
+    eur: document.querySelector('[data-sats-row="1000"] [data-cell="EUR"]').textContent,
+    usd: document.querySelector('[data-sats-row="1000"] [data-cell="USD"]').textContent,
+    caption: document.querySelector('[data-table-caption]').textContent,
+    noteHidden: document.querySelector('[data-sats-note]').hidden,
+    note: document.querySelector('[data-sats-note]').textContent,
+    btc: document.querySelector('[data-sats-row="1000"] .st-col-btc').textContent,
+  }));
+}
+async function waitForPrices(page) {
+  await page.waitForFunction(() => !document.querySelector('[data-sats-calculator]').classList.contains('is-loading'));
+}
+
+for (const language of ['nl', 'en', 'fy']) {
+  test(`${language}: unscrolled reveal cards are visible in print (#29)`, async (t) => {
+    const page = await openPage(t, `${language}/what-is-bitcoin.html`);
+    const hiddenCount = () => page.evaluate(() => [...document.querySelectorAll('.bf-reveal')].filter(el => parseFloat(getComputedStyle(el).opacity) < 1).length);
+    await page.waitForTimeout(800); // let the fade-out transition settle
+    const onScreen = await hiddenCount();
+    assert.ok(onScreen > 0, 'off-screen cards still animate in on screen');
+    await page.emulateMedia({ media: 'print' });
+    assert.equal(await hiddenCount(), 0);
+    await page.emulateMedia({ media: 'screen' });
+    await page.waitForTimeout(800);
+    assert.equal(await hiddenCount(), onScreen, 'screen animation is unchanged after printing');
+  });
+
+  test(`${language}: failed refresh never keeps a live label on old values (#30)`, async (t) => {
+    let primary = { EUR: 100000, USD: 110000 };
+    let fallback = null;
+    const page = await openPage(t, `${language}/sats-calculator.html`, true, { [MEMPOOL]: () => primary, [COINGECKO]: () => fallback });
+    await waitForPrices(page);
+    let state = await calculatorState(page);
+    assert.equal(state.error, false);
+    assert.match(state.eur, /1[.,]00/);
+    assert.match(state.usd, /1[.,]10/);
+    assert.match(state.caption, /mempool\.space/);
+    assert.equal(state.noteHidden, false);
+
+    primary = null; // both providers down
+    await page.locator('[data-refresh]').click();
+    await waitForPrices(page);
+    state = await calculatorState(page);
+    assert.equal(state.error, true);
+    assert.equal(state.eur, '–');
+    assert.equal(state.usd, '–');
+    assert.doesNotMatch(state.caption, /mempool|CoinGecko|Live/);
+    assert.equal(state.noteHidden, true);
+    assert.ok(state.btc.length > 1, 'bitcoin amounts stay visible');
+
+    fallback = { bitcoin: { eur: 50000, usd: 55000 } }; // recovery through the fallback
+    await page.locator('[data-refresh]').click();
+    await waitForPrices(page);
+    state = await calculatorState(page);
+    assert.equal(state.error, false);
+    assert.match(state.eur, /0[.,]50/);
+    assert.match(state.caption, /CoinGecko/);
+    assert.doesNotMatch(state.caption, /mempool/);
+    assert.equal(state.noteHidden, false);
+  });
+
+  test(`${language}: initial outage shows the unavailable state (#30)`, async (t) => {
+    const page = await openPage(t, `${language}/sats-calculator.html`, true, { [MEMPOOL]: () => null, [COINGECKO]: () => null });
+    await waitForPrices(page);
+    const state = await calculatorState(page);
+    assert.equal(state.error, true);
+    assert.equal(state.eur, '–');
+    assert.equal(state.noteHidden, true);
+  });
+
+  for (const [name, bad] of [['zero', 0], ['negative', -5], ['text', '100000'], ['missing', undefined]]) {
+    test(`${language}: ${name} prices never render as a quote (#33)`, async (t) => {
+      const page = await openPage(t, `${language}/sats-calculator.html`, true, {
+        [MEMPOOL]: () => ({ EUR: bad, USD: bad }),
+        [COINGECKO]: () => ({ bitcoin: { eur: bad, usd: bad } }),
+      });
+      await waitForPrices(page);
+      const state = await calculatorState(page);
+      assert.equal(state.error, true);
+      const text = await page.locator('main').textContent();
+      assert.doesNotMatch(text, /∞|NaN|Infinity/);
+      assert.equal(state.eur, '–');
+    });
+  }
+
+  test(`${language}: invalid primary data falls back to a valid provider (#33)`, async (t) => {
+    const page = await openPage(t, `${language}/sats-calculator.html`, true, {
+      [MEMPOOL]: () => ({ EUR: 0, USD: 0 }),
+      [COINGECKO]: () => ({ bitcoin: { eur: 100000, usd: 110000 } }),
+    });
+    await waitForPrices(page);
+    const state = await calculatorState(page);
+    assert.equal(state.error, false);
+    assert.match(state.eur, /1[.,]00/);
+    assert.match(state.caption, /CoinGecko/);
+  });
+
+  test(`${language}: only the map table offers sort controls (#31)`, async (t) => {
+    const calc = await openPage(t, `${language}/sats-calculator.html`, true, { [MEMPOOL]: () => null, [COINGECKO]: () => null });
+    assert.equal(await calc.locator('.st-table th[tabindex], .st-table th[aria-sort], .st-table .sort-indicator').count(), 0);
+    const map = await openPage(t, `${language}/map.html`);
+    const header = map.locator('#businessTable th').first();
+    assert.equal(await header.getAttribute('tabindex'), '0');
+    await header.focus();
+    await map.keyboard.press('Enter');
+    assert.equal(await header.getAttribute('aria-sort'), 'ascending');
+    await map.keyboard.press(' ');
+    assert.equal(await header.getAttribute('aria-sort'), 'descending');
+  });
+
+  test(`${language}: rapid copy clicks restore the default label (#32)`, async (t) => {
+    const page = await openPage(t, `${language}/index.html`, true, {}, async (p) => {
+      await p.addInitScript(() => {
+        window.__copied = [];
+        Object.defineProperty(navigator, 'clipboard', { value: { writeText: (v) => { window.__copied.push(v); return Promise.resolve(); } } });
+      });
+    });
+    const button = page.locator('[data-copy^="npub"]');
+    const label = button.locator('span');
+    const original = await label.textContent();
+    await button.click();
+    await page.waitForTimeout(150);
+    await button.click();
+    assert.equal(await label.textContent(), await button.getAttribute('data-copied-text'));
+    await page.waitForTimeout(2300);
+    assert.equal(await label.textContent(), original);
+    const copied = await page.evaluate(() => window.__copied);
+    assert.equal(copied.length, 2);
+    assert.ok(copied.every(v => v.startsWith('npub1')));
+  });
+
+  test(`${language}: a failed copy never reports success (#32)`, async (t) => {
+    const page = await openPage(t, `${language}/index.html`, true, {}, async (p) => {
+      await p.addInitScript(() => {
+        Object.defineProperty(navigator, 'clipboard', { value: { writeText: () => Promise.reject(new Error('denied')) } });
+      });
+    });
+    const button = page.locator('[data-copy^="npub"]');
+    const original = await button.locator('span').textContent();
+    await button.click();
+    await page.waitForTimeout(200);
+    assert.equal(await button.locator('span').textContent(), original);
   });
 }
