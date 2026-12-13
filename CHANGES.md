@@ -981,6 +981,11 @@ Five bugs from the independent QA of November (issues #29 to #33):
 - 33 new browser tests in `supporter-flow.test.cjs` cover these cases in nl, en and fy, with made-up price answers. No live price service is contacted.
 
 ## Maintenance notes
+
+### Contributor checks for 12 December 2026
+
+- The contributor and agent guides now include the support form tests that GitHub runs on pull requests. The browser checks are listed separately. No visitor-facing pages changed.
+
 ### README refresh - 18 November 2026
 - The README now opens with the logo, live links and screenshots of the homepage (desktop and phone) and the map page, stored in `docs/img/`.
 - Added a short "How the site works" diagram (pull request, checks, preview, Cloudflare Pages, support forms to Telegram) and listed the blog how-to and the licence in the documentation map.
