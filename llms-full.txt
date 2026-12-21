@@ -66,6 +66,9 @@ In november 2026 waren er ruim 20,1 miljoen bitcoin in omloop: bijna 96 procent 
 - **Blockchain:** Het openbare kasboek met alle bitcoinbetalingen, bijgehouden door computers over de hele wereld.
 - **Lightning:** Een snelle laag bovenop bitcoin voor kleine, goedkope betalingen.
 - **Exchange:** Een bedrijf waar je euro’s omwisselt voor bitcoin, en terug.
+- **Miner:** Een computer die betalingen in blokken vastlegt en daarvoor nieuwe bitcoin krijgt.
+- **HODL:** Bitcoin vasthouden, ook als de koers daalt. Begon in 2013 als tikfout voor “hold” op een Bitcoin-forum.
+- **Whale (walvis):** Iemand met heel veel bitcoin. Als een whale koopt of verkoopt, zie je dat soms terug in de koers.
 
 ### Wie heeft Bitcoin bedacht?
 
@@ -418,6 +421,9 @@ In November 2026 just over 20.1 million bitcoin were in circulation: almost 96 p
 - **Blockchain:** The public ledger of all bitcoin payments, kept by computers around the world.
 - **Lightning:** A fast layer on top of bitcoin for small, cheap payments.
 - **Exchange:** A company where you swap euros for bitcoin and back.
+- **Miner:** A computer that records payments in blocks and earns new bitcoin for it.
+- **HODL:** Holding on to your bitcoin, also when the price drops. It started in 2013 as a typo of “hold” on a Bitcoin forum.
+- **Whale:** Someone who owns a lot of bitcoin. When a whale buys or sells, you can sometimes see it in the price.
 
 ### Who invented Bitcoin?
 
@@ -770,6 +776,9 @@ Yn novimber 2026 wiene der goed 20,1 miljoen bitcoin yn omrin: hast 96 persint f
 - **Blockchain:** It iepenbiere kasboek mei alle bitcoinbetellingen, byhâlden troch kompjûters oer de hiele wrâld.
 - **Lightning:** In flugge laach boppe op bitcoin foar lytse, goedkeape betellingen.
 - **Exchange:** In bedriuw dêr't jo euro’s ynwikselje foar bitcoin, en werom.
+- **Miner:** In kompjûter dy’t betellingen yn blokken fêstleit en dêr nije bitcoin foar krijt.
+- **HODL:** Bitcoin fêsthâlde, ek as de koers sakket. Begûn yn 2013 as tikflater fan “hold” op in Bitcoin-forum.
+- **Whale (walfisk):** Ien mei hiel folle bitcoin. As in whale keapet of ferkeapet, sjogge jo dat soms werom yn de koers.
 
 ### Wa hat Bitcoin betocht?
 

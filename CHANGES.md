@@ -980,6 +980,15 @@ Five bugs from the independent QA of November (issues #29 to #33):
 - **The copy button always goes back to its label (#32).** Two quick clicks on "Kopieer npub" left it stuck on "Gekopieerd!".
 - 33 new browser tests in `supporter-flow.test.cjs` cover these cases in nl, en and fy, with made-up price answers. No live price service is contacted.
 
+## Round 52: Search wins from December data (December 2026)
+
+Based on 28 days of Search Console data (20 November to 18 December 2026):
+
+- **"Wat is Bitcoin?" has three more glossary words: Miner, HODL and Whale.** People found the page with searches like "jargon voor een bezitter van zeer grote hoeveelheden bitcoins", but the page did not answer that. The glossary is now a full 3 by 3 grid in nl, en and fy, and the Markdown summaries match.
+- **The glossary is in the structured data** as a `DefinedTermSet`, so search engines and AI tools can read each word with its meaning.
+- **The English calculator title names the words people search for:** "Sats Calculator and Satoshi Converter: sats to EUR and USD". Searches included "satoshi calculator" and "sat converter". The calculator data in all three languages has the same alternative names.
+- Sitemap dates and `llms.txt` are updated. `llms-full.txt` is regenerated.
+
 ## Maintenance notes
 ### README refresh - 18 November 2026
 - The README now opens with the logo, live links and screenshots of the homepage (desktop and phone) and the map page, stored in `docs/img/`.

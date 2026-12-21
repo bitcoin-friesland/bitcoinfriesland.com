@@ -32,6 +32,9 @@ In november 2026 waren er ruim 20,1 miljoen bitcoin in omloop: bijna 96 procent 
 - **Blockchain:** Het openbare kasboek met alle bitcoinbetalingen, bijgehouden door computers over de hele wereld.
 - **Lightning:** Een snelle laag bovenop bitcoin voor kleine, goedkope betalingen.
 - **Exchange:** Een bedrijf waar je euro’s omwisselt voor bitcoin, en terug.
+- **Miner:** Een computer die betalingen in blokken vastlegt en daarvoor nieuwe bitcoin krijgt.
+- **HODL:** Bitcoin vasthouden, ook als de koers daalt. Begon in 2013 als tikfout voor “hold” op een Bitcoin-forum.
+- **Whale (walvis):** Iemand met heel veel bitcoin. Als een whale koopt of verkoopt, zie je dat soms terug in de koers.
 
 ## Wie heeft Bitcoin bedacht?
 

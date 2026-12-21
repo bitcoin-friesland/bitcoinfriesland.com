@@ -32,6 +32,9 @@ In November 2026 just over 20.1 million bitcoin were in circulation: almost 96 p
 - **Blockchain:** The public ledger of all bitcoin payments, kept by computers around the world.
 - **Lightning:** A fast layer on top of bitcoin for small, cheap payments.
 - **Exchange:** A company where you swap euros for bitcoin and back.
+- **Miner:** A computer that records payments in blocks and earns new bitcoin for it.
+- **HODL:** Holding on to your bitcoin, also when the price drops. It started in 2013 as a typo of “hold” on a Bitcoin forum.
+- **Whale:** Someone who owns a lot of bitcoin. When a whale buys or sells, you can sometimes see it in the price.
 
 ## Who invented Bitcoin?
 
