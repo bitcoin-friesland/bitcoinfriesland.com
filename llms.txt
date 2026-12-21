@@ -18,7 +18,7 @@ Important facts:
 - Bitcoin Friesland was started by two Noderunners (https://noderunners.network/).
 - Follow the community on Nostr (npub15qgfat6kkmzecup683u64lalqdceaejq97d8z8njhwk0c68umx6qcs5dcm) and on X (@bitcoinfryslan).
 
-Last updated: 12 December 2026.
+Last updated: 21 December 2026.
 
 ## Quick answers
 

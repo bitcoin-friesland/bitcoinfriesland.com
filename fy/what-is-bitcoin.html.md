@@ -32,6 +32,9 @@ Yn novimber 2026 wiene der goed 20,1 miljoen bitcoin yn omrin: hast 96 persint f
 - **Blockchain:** It iepenbiere kasboek mei alle bitcoinbetellingen, byhâlden troch kompjûters oer de hiele wrâld.
 - **Lightning:** In flugge laach boppe op bitcoin foar lytse, goedkeape betellingen.
 - **Exchange:** In bedriuw dêr't jo euro’s ynwikselje foar bitcoin, en werom.
+- **Miner:** In kompjûter dy’t betellingen yn blokken fêstleit en dêr nije bitcoin foar krijt.
+- **HODL:** Bitcoin fêsthâlde, ek as de koers sakket. Begûn yn 2013 as tikflater fan “hold” op in Bitcoin-forum.
+- **Whale (walfisk):** Ien mei hiel folle bitcoin. As in whale keapet of ferkeapet, sjogge jo dat soms werom yn de koers.
 
 ## Wa hat Bitcoin betocht?
 
