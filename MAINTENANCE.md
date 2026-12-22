@@ -132,7 +132,7 @@ After a human approves and publishes changes, a verified site owner can inspect 
 
 ## Branch and deployment handoff
 
-The [`Site quality` workflow](.github/workflows/site-quality.yml) runs the site audit, dependency-free regression tests, runtime syntax check and browser suites on pull requests, pushes to `main`, and manual dispatch. Feature-branch pushes alone do not trigger it. It uses pinned action commits and read-only repository permissions. It does not run the optional Playwright suite, deploy or test external services. Making its status a required merge check is a repository-owner setting.
+The [`Site quality` workflow](.github/workflows/site-quality.yml) runs the site audit, dependency-free regression tests, runtime syntax check and browser suites on pull requests, pushes to `main`, and manual dispatch. Feature-branch pushes alone do not trigger it. It uses pinned action commits and read-only repository permissions. It does not deploy or test external services. Making its status a required merge check is a repository-owner setting.
 
 Previews: Cloudflare Pages builds every pushed branch automatically at `https://<branch-name>.bitcoinfriesland-com.pages.dev` (Cloudflare shortens long branch names) and reports the URL as a check on the pull request. Use that URL to review a change; it is not production. `node prepare-preview.cjs` still creates a clean staging copy with noindex headers if a separate manual preview is ever needed; never deploy that copy to production.
 

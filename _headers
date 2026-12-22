@@ -58,6 +58,8 @@
   X-Robots-Tag: noindex
 /README.md
   X-Robots-Tag: noindex
+/accessibility.test.cjs
+  X-Robots-Tag: noindex
 /audit-site.cjs
   X-Robots-Tag: noindex
 /audit-site.test.cjs
