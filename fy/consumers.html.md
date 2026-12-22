@@ -5,7 +5,7 @@ Praktyske earste stappen foar minsken yn Fryslân dy't mei Bitcoin begjinne woll
 ## Earste stappen
 
 1. **Kies in wallet.** Begjin mei in brûkerfreonlike app lykas Wallet of Satoshi, BlueWallet of Phoenix.
-2. **Keapje jo earste bitcoin** fia in betrouber hannelsplatfoarm lykas Bitonic of Strike.
+2. **Keapje jo earste bitcoin** fia in betrouber hannelsplatfoarm lykas Strike, wave.space of Bitonic.
 3. **Besykje in Bitcoin-gearkomste** fan Bitcoin Fryslân om fan oaren te learen.
 
 ## Beteljen en sparjen
@@ -15,7 +15,7 @@ Praktyske earste stappen foar minsken yn Fryslân dy't mei Bitcoin begjinne woll
 
 ## Bitcoin omsette nei euro's
 
-Dat kin fia in útwikseling lykas Bitonic of Strike, fia guon Bitcoin-jildautomaten of peer-to-peer fia platfoarms as Bisq en Hodl Hodl. Bliuw op de hichte fan de aktuele belestingregels yn Nederlân.
+Dat kin fia in útwikseling lykas Bitonic, Strike of wave.space, fia guon Bitcoin-jildautomaten of peer-to-peer fia platfoarms as Bisq en Hodl Hodl. Bliuw op de hichte fan de aktuele belestingregels yn Nederlân.
 
 - Side: https://bitcoinfriesland.com/fy/consumers
 - Bitcoin Kaart: https://bitcoinfriesland.com/fy/map

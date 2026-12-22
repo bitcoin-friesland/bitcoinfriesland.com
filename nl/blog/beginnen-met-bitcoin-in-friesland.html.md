@@ -1,8 +1,8 @@
 # Beginnen met Bitcoin in Friesland: een praktische gids
 
-22 juni 2026 · door Bitcoin Friesland
+22 juni 2026 · bijgewerkt 22 december 2026 · door Bitcoin Friesland
 
-Wil je beginnen met Bitcoin, maar weet je niet waar je moet starten? Je bent niet de enige. In deze gids lopen we stap voor stap door de basis, met praktische tips en links naar betrouwbare Nederlandse diensten. En het mooie is: in Friesland sta je er niet alleen voor. Er is een actieve community die je graag op weg helpt.
+Wil je beginnen met Bitcoin, maar weet je niet waar je moet starten? Je bent niet de enige. In deze gids lopen we stap voor stap door de basis, met praktische tips en links naar betrouwbare diensten. En het mooie is: in Friesland sta je er niet alleen voor. Er is een actieve community die je graag op weg helpt.
 
 ## 1. Wat heb je nodig? Een wallet
 
@@ -10,7 +10,7 @@ Een wallet is een app waarin je je bitcoin bewaart. Anders dan bij een bankreken
 
 ## 2. Je eerste bitcoin kopen
 
-In Nederland koop je eenvoudig en legaal bitcoin via een exchange of broker. Bekende Nederlandse opties zijn Bitvavo en Bitonic. Begin klein: koop een bedrag dat je kunt missen en waar je rustig van kunt leren. Zo went het proces zonder dat je risico van betekenis loopt. Meer uitleg over kopen en omzetten vind je op de pagina [Bitcoin voor consumenten](https://bitcoinfriesland.com/nl/consumers).
+In Nederland koop je eenvoudig en legaal bitcoin via een exchange of broker. Wij noemen er drie: Strike (een betaalapp met Lightning), wave.space (een Europees platform met alleen bitcoin) en Bitonic (een Nederlandse broker sinds 2012). Begin klein: koop een bedrag dat je kunt missen en waar je rustig van kunt leren. Zo went het proces zonder dat je risico van betekenis loopt. Meer uitleg over kopen en omzetten vind je op de pagina [Bitcoin voor consumenten](https://bitcoinfriesland.com/nl/consumers).
 
 ## 3. Veilig bewaren: jouw sleutels, jouw bitcoin
 
