@@ -296,7 +296,7 @@ Praktische eerste stappen voor mensen in Friesland die met Bitcoin willen beginn
 ### Eerste stappen
 
 1. **Kies een wallet.** Begin met een gebruiksvriendelijke app zoals Wallet of Satoshi, BlueWallet of Phoenix. Wallet of Satoshi is de makkelijkste start; je beheert er zelf je sleutels.
-2. **Koop je eerste bitcoin**, bijvoorbeeld via Strike of wave.space. Heb je al bitcoin bij een andere aanbieder, stuur dan een klein bedrag naar je wallet om te oefenen.
+2. **Koop je eerste bitcoin**, bijvoorbeeld via Strike, wave.space of Bitonic. Heb je al bitcoin bij een andere aanbieder, stuur dan een klein bedrag naar je wallet om te oefenen.
 3. **Bezoek een Bitcoin-meetup** van Bitcoin Friesland om van anderen te leren.
 
 ### Betalen en sparen
@@ -651,7 +651,7 @@ Practical first steps for people in Friesland who want to get started with Bitco
 ### First steps
 
 1. **Pick a wallet.** Start with a user-friendly app such as Wallet of Satoshi, BlueWallet or Phoenix. Wallet of Satoshi is the easiest start, and you hold your own keys.
-2. **Buy your first bitcoin**, for example via Strike or wave.space. If you already hold bitcoin with another provider, send a small amount to your wallet to practise.
+2. **Buy your first bitcoin**, for example via Strike, wave.space or Bitonic. If you already hold bitcoin with another provider, send a small amount to your wallet to practise.
 3. **Visit a Bitcoin meetup** from Bitcoin Friesland to learn from others.
 
 ### Paying and saving
@@ -1006,7 +1006,7 @@ Praktyske earste stappen foar minsken yn Fryslân dy't mei Bitcoin begjinne woll
 ### Earste stappen
 
 1. **Kies in wallet.** Begjin mei in brûkerfreonlike app lykas Wallet of Satoshi, BlueWallet of Phoenix.
-2. **Keapje jo earste bitcoin** fia in betrouber hannelsplatfoarm lykas Bitonic of Strike.
+2. **Keapje jo earste bitcoin** fia in betrouber hannelsplatfoarm lykas Strike, wave.space of Bitonic.
 3. **Besykje in Bitcoin-gearkomste** fan Bitcoin Fryslân om fan oaren te learen.
 
 ### Beteljen en sparjen
@@ -1016,7 +1016,7 @@ Praktyske earste stappen foar minsken yn Fryslân dy't mei Bitcoin begjinne woll
 
 ### Bitcoin omsette nei euro's
 
-Dat kin fia in útwikseling lykas Bitonic of Strike, fia guon Bitcoin-jildautomaten of peer-to-peer fia platfoarms as Bisq en Hodl Hodl. Bliuw op de hichte fan de aktuele belestingregels yn Nederlân.
+Dat kin fia in útwikseling lykas Bitonic, Strike of wave.space, fia guon Bitcoin-jildautomaten of peer-to-peer fia platfoarms as Bisq en Hodl Hodl. Bliuw op de hichte fan de aktuele belestingregels yn Nederlân.
 
 - Side: https://bitcoinfriesland.com/fy/consumers
 - Bitcoin Kaart: https://bitcoinfriesland.com/fy/map

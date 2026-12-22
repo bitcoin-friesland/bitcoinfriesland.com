@@ -1012,7 +1012,7 @@ Search Console showed "betalen met bitcoin" at position 15 for the Lightning gui
 - **The map pages list all 20 towns with the number of places** (nl, en and fy). A test compares that list and the guide's numbers with the table.
 - "Wat is Bitcoin?" links to the guide, and the "Lees ook" links use the same words as the new title.
 
-### One list of places to buy bitcoin (22 December 2026)
+### One list of exchanges and brokers (22 December 2026)
 
 - Every page now names the same three: Strike, wave.space and Bitonic. The homepages (nl, en, fy) and the beginner guide still named Bitvavo, Coinbase and Kraken. A test keeps the list the same.
 
