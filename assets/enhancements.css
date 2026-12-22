@@ -2755,7 +2755,7 @@ body.st main.bg-gradient-to-br.from-white { background: #fff !important; }
 /* Map payment cells: readable text ("Ja" / "Niet vermeld") in the sticker style.
    The text stays for search engines, AI summaries and screen readers. */
 .st #businessTable td[data-listed] { font-size: 0.85rem; white-space: nowrap; }
-.st #businessTable td[data-listed="yes"]::before { content: "✓"; display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; margin-right: 0.35rem; border: 2px solid var(--st-ink); border-radius: 50%; background: #c8f5d6; color: #0b6b2f; font-weight: 800; font-size: 0.8rem; line-height: 1; box-shadow: 2px 2px 0 var(--st-ink); vertical-align: middle; }
+.st #businessTable td[data-listed="yes"]::before { content: ""; display: inline-block; width: 1.35rem; height: 1.35rem; margin-right: 0.35rem; border: 2px solid var(--st-ink); border-radius: 50%; background: #c8f5d6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b6b2f' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 13 4 4L19 7'/%3E%3C/svg%3E") center / 0.8rem no-repeat; box-shadow: 2px 2px 0 var(--st-ink); vertical-align: middle; }
 .st #businessTable td[data-listed="yes"] { color: #0b6b2f; }
 .st #businessTable td[data-listed="unknown"] { color: #71717a; font-weight: 600; white-space: normal; }
 
@@ -2765,3 +2765,21 @@ body.st main.bg-gradient-to-br.from-white { background: #fff !important; }
 .st .link-item p { color: #4b5563; }
 .st .email-invitation h2 { font-size: 1.5rem; margin-bottom: 1rem; }
 .st .email-invitation .st-btn { margin-top: 1rem; }
+
+/* ---------- Small visual fixes (22 December 2026) ---------- */
+/* The compiled mobile styles give every second button a top margin and extra side padding. */
+.st .st-seg button { margin: 0 !important; }
+.st .st-event-more { padding-inline: 0 !important; }
+/* Long questions squeezed the FAQ arrow on phones. */
+.st [onclick^="toggleFAQ"] svg { flex-shrink: 0; margin-left: 0.75rem; }
+/* The warning label is a sticker, not a full-width bar. */
+.st footer .bf-risk-note h3 { justify-self: start; }
+/* Larger tap area for footer links; the negative margin keeps the layout the same. */
+.st footer li a { display: inline-flex; padding-block: 0.25rem; margin-block: -0.25rem; }
+/* Space between text and button in cards without an icon. */
+.st-card--compact > p + .st-btn { margin-top: 1rem; }
+/* Support page: air under headings, equal cards, icon centred in its circle. */
+.support-option h2, .support-donation h2, .support-shop h2, .support-independence h2, .support-transparency h2 { margin-bottom: 0.75rem; }
+.support-split:has(> .support-donation) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: stretch; }
+@media (max-width: 860px) { .support-split:has(> .support-donation) { grid-template-columns: minmax(0, 1fr); } }
+.st .support-transparency-mark { font-size: 1.4rem; line-height: 1; }

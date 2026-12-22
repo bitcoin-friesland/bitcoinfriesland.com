@@ -1016,6 +1016,19 @@ Search Console showed "betalen met bitcoin" at position 15 for the Lightning gui
 
 - Every page now names the same three: Strike, wave.space and Bitonic. The homepages (nl, en, fy) and the beginner guide still named Bitvavo, Coinbase and Kraken. A test keeps the list the same.
 
+## Round 55: Small visual fixes (December 2026)
+
+- **404 page:** the blue button had black text. It is white now.
+- **Calculator on phones:** the euro and dollar buttons stand on one line.
+- **Questions on phones:** the arrow keeps its size next to a long question.
+- **Support pages:** headings no longer touch the text, the two donation cards
+  are equal, and the arrow sits in the middle of its circle.
+- **Links page:** the hero is as wide as on the other pages.
+- **Footer:** the guides and event pages have the same icons as the other
+  pages, and all footer links have a larger tap area.
+- **Treasure hunt:** a broken arrow and one Dutch spelling error are fixed.
+- **Tests:** a browser test now protects these points.
+
 ## Maintenance notes
 
 ### Contributor checks for 12 December 2026
