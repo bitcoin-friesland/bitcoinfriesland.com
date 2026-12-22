@@ -84,6 +84,7 @@ test('small layout details stay correct on phone and desktop', async () => {
     assert.ok(arrows.length > 0 && arrows.every((arrow) => arrow.width === 20), `${language}: FAQ arrows keep their size`);
     const links = await boxes(`${language}/index.html`, 375, 'footer li a');
     assert.ok(links.length > 0 && links.every((link) => link.height >= 24), `${language}: footer tap targets`);
+    assert.ok(links.every((link, index) => index === 0 || link.top < links[index - 1].top || link.top >= links[index - 1].top + links[index - 1].height), `${language}: footer tap targets do not overlap`);
     const cards = await boxes(`${language}/support.html`, 1440, '.support-donation, .support-shop');
     assert.equal(cards.length, 2);
     assert.deepEqual([cards[0].top, cards[0].width, cards[0].height], [cards[1].top, cards[1].width, cards[1].height], `${language}: equal donation cards`);

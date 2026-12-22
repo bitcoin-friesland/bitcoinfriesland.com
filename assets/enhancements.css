@@ -2775,7 +2775,7 @@ body.st main.bg-gradient-to-br.from-white { background: #fff !important; }
 /* The warning label is a sticker, not a full-width bar. */
 .st footer .bf-risk-note h3 { justify-self: start; }
 /* Larger tap area for footer links; the negative margin keeps the layout the same. */
-.st footer li a { display: inline-flex; padding-block: 0.3rem; margin-block: -0.3rem; }
+.st footer li a { display: inline-flex; padding-block: 0.25rem; margin-block: -0.25rem; }
 /* Space between text and button in cards without an icon. */
 .st-card--compact > p + .st-btn { margin-top: 1rem; }
 /* Support page: air under headings, equal cards, icon centred in its circle. */
