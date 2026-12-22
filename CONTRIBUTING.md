@@ -46,7 +46,7 @@ Thanks for helping build the Bitcoin Friesland website. This repo is worked on b
 ## Checklist for visual/structural changes
 
 - [ ] Custom CSS goes in `assets/enhancements.css` (never edit the compiled `assets/styles.css`) and follows [DESIGN.md](DESIGN.md)
-- [ ] New sections use prefixed custom classes (e.g. `.nr-promo-*`), not uncompiled Tailwind classes
+- [ ] New sections use prefixed custom classes (e.g. `.st-*`), not uncompiled Tailwind classes
 - [ ] Images use `<picture>` with WebP + fallback and explicit `width`/`height`
 - [ ] New JS behavior goes in `assets/main.js`, dependency-free
 - [ ] Checked mobile nav, language dropdown and FAQ still work
@@ -62,7 +62,7 @@ Thanks for helping build the Bitcoin Friesland website. This repo is worked on b
 - Keep credentials, `.env` files, supporter records and browser reports out of Git. `.gitignore` is a convenience, not a security boundary; review `git diff --cached` before committing.
 - Use placeholder values only in committed `.env.example` files. Ignoring a file does not untrack it or remove it from history.
 - Keep changes focused and preserve other contributors' uncommitted work. Documentation-only edits do not need asset version or sitemap date changes.
-- Use the [optional browser suite](MAINTENANCE.md#supporter-flow-regression-tests) for interaction changes. CI currently runs the dependency-free checks, not Playwright.
+- CI also runs the [browser suites](MAINTENANCE.md#supporter-flow-regression-tests) (interaction and accessibility). Run them locally before you push visual or interaction changes.
 
 ## Questions?
 

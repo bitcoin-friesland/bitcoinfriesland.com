@@ -114,6 +114,11 @@ for (const file of pages) {
   const h1Count = (source.match(/<h1\b/gi) || []).length;
   if (h1Count !== 1) report(file, `expected one h1, found ${h1Count}`);
 
+  // Text directly inside a list or table row is always a leftover, for example a stray "+" from a diff.
+  for (const match of source.matchAll(/(?:<[ou]l\b[^>]*>|<\/li>|<tr\b[^>]*>|<\/t[dh]>)([^<]*)/gi)) {
+    if (match[1].trim()) report(file, `stray text between list items or table cells: "${match[1].trim().slice(0, 40)}"`);
+  }
+
   const ids = new Set();
   for (const match of source.matchAll(/\bid="([^"]+)"/g)) {
     if (ids.has(match[1])) report(file, `duplicate id: ${match[1]}`);

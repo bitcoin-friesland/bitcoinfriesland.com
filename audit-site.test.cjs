@@ -177,3 +177,11 @@ test('map Markdown summary must list the same businesses as the map table', (t) 
   assert.equal(result.status, 1);
   assert.match(result.output, /nl\/map\.html\.md: business list is out of date/);
 });
+
+test('stray text between list items is reported', (t) => {
+  const directory = fixture(t);
+  edit(directory, 'nl/support.html', source => source.replace('</li>', '</li>\n+'));
+  const result = audit(directory);
+  assert.equal(result.status, 1);
+  assert.match(result.output, /nl\/support\.html: stray text between list items or table cells: "\+"/);
+});

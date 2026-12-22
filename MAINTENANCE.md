@@ -57,7 +57,7 @@ Both maintenance helpers support `--help` and reject unknown or extra arguments 
 
 Despite its original name, this suite also covers homepage scroll/skip links, responsive navigation focus, dropdown dismissal and business search. Keep this coverage when changing shared JavaScript.
 
-`supporter-flow.test.cjs` is an optional Playwright browser suite; Playwright is a development tool only, not a site dependency. With Playwright and its Chromium browser available in your development environment, run `node --test supporter-flow.test.cjs`. You can point `BROWSER_EXECUTABLE` at an installed Chrome/Chromium executable instead. The dependency-free audit tests remain separate.
+`supporter-flow.test.cjs` (interaction) and `accessibility.test.cjs` (axe-core on every page at 320 and 1440 pixels: WCAG 2.2 AA, script errors, sideways scroll) are Playwright browser suites. CI runs both in its `browser` job. Playwright and axe-core are development tools only, not site dependencies: install them outside the repository, as the workflow does. Then run `node --test accessibility.test.cjs supporter-flow.test.cjs`. Automated accessibility checks do not find every problem, so still test with a keyboard. You can point `BROWSER_EXECUTABLE` at an installed Chrome/Chromium executable instead. The dependency-free audit tests remain separate.
 
 The suite intercepts all network requests, serves local fixture files and prevents real submissions. It tests Enter navigation, required email and chat contact, whitespace-only names/addresses, missing preferences, switching delivery methods and pickup payloads in all three languages. It does not prove Telegram delivery, payment success or backend activation. Keep the `form-name` values, honeypot and field names intact: the Cloudflare Pages Function in `functions/[lang]/support.js` validates exactly those.
 
@@ -132,7 +132,7 @@ After a human approves and publishes changes, a verified site owner can inspect 
 
 ## Branch and deployment handoff
 
-The [`Site quality` workflow](.github/workflows/site-quality.yml) runs the site audit, dependency-free regression tests and runtime syntax check on pull requests, pushes to `main`, and manual dispatch. Feature-branch pushes alone do not trigger it. It uses pinned action commits and read-only repository permissions. It does not run the optional Playwright suite, deploy or test external services. Making its status a required merge check is a repository-owner setting.
+The [`Site quality` workflow](.github/workflows/site-quality.yml) runs the site audit, dependency-free regression tests, runtime syntax check and browser suites on pull requests, pushes to `main`, and manual dispatch. Feature-branch pushes alone do not trigger it. It uses pinned action commits and read-only repository permissions. It does not run the optional Playwright suite, deploy or test external services. Making its status a required merge check is a repository-owner setting.
 
 Previews: Cloudflare Pages builds every pushed branch automatically at `https://<branch-name>.bitcoinfriesland-com.pages.dev` (Cloudflare shortens long branch names) and reports the URL as a check on the pull request. Use that URL to review a change; it is not production. `node prepare-preview.cjs` still creates a clean staging copy with noindex headers if a separate manual preview is ever needed; never deploy that copy to production.
 

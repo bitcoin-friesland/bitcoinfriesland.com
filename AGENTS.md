@@ -48,7 +48,7 @@ The site is trilingual (`nl/`, `en/`, `fy/`) with language parity. When you add 
 ## 5. Verification & honesty
 
 - Run the [local checks](MAINTENANCE.md#verification) from the repository root. The [Site quality workflow](.github/workflows/site-quality.yml) uses Node.js 22 and includes the support form tests.
-- For interaction changes, also run the [optional browser suite](MAINTENANCE.md#supporter-flow-regression-tests). Record which checks ran, which languages you inspected and any gaps in the PR.
+- For visual or interaction changes, also run the [browser suites](MAINTENANCE.md#supporter-flow-regression-tests). Record which checks ran, which languages you inspected and any gaps in the PR.
 - Test by serving the repo (`npx serve .`) and clicking through all three languages when possible.
 - If you cannot run or render something, **say so explicitly in the PR body** — never claim a page "works" without verification.
 - Do not invent dates, URLs, prices or statistics. Fetch and verify external facts, or omit them.

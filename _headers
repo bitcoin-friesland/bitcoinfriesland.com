@@ -4,6 +4,8 @@
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), payment=()
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'
 
 # main.js and enhancements.css are referenced with ?v=..., so a new version is a new URL.
 /assets/main.js
@@ -38,3 +40,47 @@
 # Self-hosted fonts: file names change when a font changes, so cache them for a year.
 /assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Contributor files are deployed with the site; keep them out of search results.
+/AGENTS.md
+  X-Robots-Tag: noindex
+/AI_CONTEXT.md
+  X-Robots-Tag: noindex
+/BACKLOG.md
+  X-Robots-Tag: noindex
+/CHANGES.md
+  X-Robots-Tag: noindex
+/CONTRIBUTING.md
+  X-Robots-Tag: noindex
+/DESIGN.md
+  X-Robots-Tag: noindex
+/MAINTENANCE.md
+  X-Robots-Tag: noindex
+/README.md
+  X-Robots-Tag: noindex
+/audit-site.cjs
+  X-Robots-Tag: noindex
+/audit-site.test.cjs
+  X-Robots-Tag: noindex
+/forms-function.test.cjs
+  X-Robots-Tag: noindex
+/maintain-footer.cjs
+  X-Robots-Tag: noindex
+/maintain-llms-full.cjs
+  X-Robots-Tag: noindex
+/maintain-map-md.cjs
+  X-Robots-Tag: noindex
+/maintain-pages.cjs
+  X-Robots-Tag: noindex
+/maintenance.test.cjs
+  X-Robots-Tag: noindex
+/prepare-preview.cjs
+  X-Robots-Tag: noindex
+/supporter-flow.test.cjs
+  X-Robots-Tag: noindex
+/translations-frisian.cjs
+  X-Robots-Tag: noindex
+/translations-restore.cjs
+  X-Robots-Tag: noindex
+/nl/blog/HOW-TO-ADD-A-POST.md
+  X-Robots-Tag: noindex

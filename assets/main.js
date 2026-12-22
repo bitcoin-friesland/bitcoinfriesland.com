@@ -118,30 +118,6 @@ function toggleFAQ(element) {
   element.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
 }
 
-// Noderunners promo: copy discount code to clipboard
-function copyPromoCode(button) {
-  var code = 'BITCOINFRIESLAND';
-  var label = button.querySelector('span');
-  function markCopied() {
-    button.classList.add('nr-copied');
-    if (label) label.textContent = button.getAttribute('data-copied-text');
-    setTimeout(function() {
-      button.classList.remove('nr-copied');
-      if (label) label.textContent = button.getAttribute('data-copy-text');
-    }, 2000);
-  }
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(code).then(markCopied).catch(function() {});
-  } else {
-    var ta = document.createElement('textarea');
-    ta.value = code;
-    document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand('copy'); markCopied(); } catch (e) {}
-    document.body.removeChild(ta);
-  }
-}
-
 // Keyboard accessibility: make click-only controls operable with Enter/Space
 document.addEventListener('DOMContentLoaded', function() {
   function makeAccessible(el, expandable) {
@@ -191,7 +167,7 @@ document.addEventListener('DOMContentLoaded', function() {
     makeAccessible(el, true);
   });
 
-  // Mark the current navigation destination, including clean Netlify URLs.
+  // Mark the current navigation destination, including clean URLs without .html.
   function normalizedPath(pathname) {
     return pathname.replace(/index\.html$/, '').replace(/\.html$/, '').replace(/\/$/, '') || '/';
   }
@@ -684,10 +660,16 @@ document.addEventListener('DOMContentLoaded', function() {
     return digits ? parseInt(digits, 10) : null;
   }
   function parseFiat(text) {
-    var cleaned = String(text).replace(/[\s ]/g, '');
-    if (decimalSeparator === ',') cleaned = cleaned.replace(/\./g, '').replace(',', '.');
-    else cleaned = cleaned.replace(/,/g, '');
-    var value = parseFloat(cleaned.replace(/[^\d.]/g, ''));
+    var cleaned = String(text).replace(/[^\d.,]/g, '');
+    var other = decimalSeparator === ',' ? '.' : ',';
+    // Phone keyboards often offer only one separator. A single "wrong" one that is not
+    // followed by exactly three digits is a decimal mark: "1.5" in Dutch means 1,5.
+    if (cleaned.indexOf(decimalSeparator) === -1 && cleaned.split(other).length === 2 && !/^\d{1,3}[.,]\d{3}$/.test(cleaned)) {
+      cleaned = cleaned.replace(other, '.');
+    } else {
+      cleaned = cleaned.split(other).join('').replace(decimalSeparator, '.');
+    }
+    var value = parseFloat(cleaned);
     return isNaN(value) ? null : value;
   }
   function price() {

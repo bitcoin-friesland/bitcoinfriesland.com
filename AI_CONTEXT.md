@@ -41,7 +41,7 @@
 - `node --test audit-site.test.cjs`: Regression tests for the audit using temporary site copies (Node.js 20+). See MAINTENANCE.md for coverage and limitations.
 - `node --test maintenance.test.cjs` covers CLI safety, event archiving and preview staging.
 - `node --test forms-function.test.cjs` checks the support forms in all three languages and exercises delivery with a mock Telegram endpoint.
-- Use [the complete verification sequence](MAINTENANCE.md#verification) before opening a PR. [Site quality](.github/workflows/site-quality.yml) runs all three test files on PRs, pushes to `main` and manual dispatch. The [browser suite](MAINTENANCE.md#supporter-flow-regression-tests) runs separately.
+- Use [the complete verification sequence](MAINTENANCE.md#verification) before opening a PR. [Site quality](.github/workflows/site-quality.yml) runs these three test files and the [browser suites](MAINTENANCE.md#supporter-flow-regression-tests) (`supporter-flow.test.cjs`, `accessibility.test.cjs`) on PRs, pushes to `main` and manual dispatch.
 - `node prepare-preview.cjs`: Creates a fresh temporary public-file staging directory with preview-only noindex headers. Deploy that directory to the existing preview site; never deploy it to production.
 
 ## Source layout notes
