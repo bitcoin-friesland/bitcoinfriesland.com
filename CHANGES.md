@@ -990,6 +990,11 @@ Based on 28 days of Search Console data (20 November to 18 December 2026):
 - Sitemap dates and `llms.txt` are updated. `llms-full.txt` is regenerated.
 
 ## Maintenance notes
+
+### Contributor checks for 12 December 2026
+
+- The contributor and agent guides now include the support form tests that GitHub runs on pull requests. The browser checks are listed separately. No visitor-facing pages changed.
+
 ### README refresh - 18 November 2026
 - The README now opens with the logo, live links and screenshots of the homepage (desktop and phone) and the map page, stored in `docs/img/`.
 - Added a short "How the site works" diagram (pull request, checks, preview, Cloudflare Pages, support forms to Telegram) and listed the blog how-to and the licence in the documentation map.

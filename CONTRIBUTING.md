@@ -21,7 +21,7 @@ Thanks for helping build the Bitcoin Friesland website. This repo is worked on b
 3. Test locally — no build step needed:
    ```sh
    node audit-site.cjs
-   node --test audit-site.test.cjs maintenance.test.cjs
+   node --test audit-site.test.cjs maintenance.test.cjs forms-function.test.cjs
    node --check assets/main.js
    git diff --check
    python3 -m http.server 8000 --bind 127.0.0.1
