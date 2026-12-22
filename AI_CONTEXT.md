@@ -39,7 +39,9 @@
 - `translations-frisian.cjs`: Applies additional Frisian translations to `fy/map.html`.
 - `audit-site.cjs`: Read-only audit for SEO/social metadata, JSON-LD syntax, image dimensions and alt text, local references, language parity, canonical sitemap URLs, shared asset versions and LLM discovery files.
 - `node --test audit-site.test.cjs`: Regression tests for the audit using temporary site copies (Node.js 20+). See MAINTENANCE.md for coverage and limitations.
-- `node --test maintenance.test.cjs`: CLI safety, event archive and preview staging checks. The Site quality GitHub workflow runs these with the audit tests on PRs, pushes to `main`, and manual dispatch; feature-branch pushes alone do not trigger it.
+- `node --test maintenance.test.cjs` covers CLI safety, event archiving and preview staging.
+- `node --test forms-function.test.cjs` checks the support forms in all three languages and exercises delivery with a mock Telegram endpoint.
+- Use [the complete verification sequence](MAINTENANCE.md#verification) before opening a PR. [Site quality](.github/workflows/site-quality.yml) runs these three test files and the [browser suites](MAINTENANCE.md#supporter-flow-regression-tests) (`supporter-flow.test.cjs`, `accessibility.test.cjs`) on PRs, pushes to `main` and manual dispatch.
 - `node prepare-preview.cjs`: Creates a fresh temporary public-file staging directory with preview-only noindex headers. Deploy that directory to the existing preview site; never deploy it to production.
 
 ## Source layout notes

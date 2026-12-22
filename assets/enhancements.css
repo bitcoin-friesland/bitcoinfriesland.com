@@ -340,247 +340,6 @@ nav.sticky::after {
 }
 
 /* ============================================================
-   Noderunners Conference 2026 promo (homepage, all languages)
-   Self-contained: custom prefixed classes only, so it renders
-   identically without depending on the compiled Tailwind set.
-   ============================================================ */
-.nr-promo {
-  position: relative;
-  overflow: hidden;
-  background:
-    radial-gradient(720px 340px at 18% -10%, rgba(249,115,22,.16), transparent 62%),
-    radial-gradient(720px 340px at 84% 108%, rgba(234,56,76,.12), transparent 62%),
-    linear-gradient(180deg, #0b1220 0%, #0f172a 100%);
-  padding: 5rem 0;
-}
-.nr-promo-inner {
-  position: relative;
-  z-index: 1;
-  max-width: 56rem;
-  margin: 0 auto;
-  padding: 0 1rem;
-  text-align: center;
-}
-@media (min-width: 640px) { .nr-promo-inner { padding: 0 1.5rem; } }
-@media (min-width: 1024px) { .nr-promo-inner { padding: 0 2rem; } }
-.nr-promo-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-  padding: .5rem 1.1rem;
-  border-radius: 9999px;
-  border: 1px solid rgba(249,115,22,.45);
-  background: rgba(249,115,22,.12);
-  color: var(--bf-orange);
-  font-size: .75rem;
-  font-weight: 700;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-.nr-promo-badge svg { width: .95rem; height: .95rem; }
-.nr-promo-title {
-  margin: 1.4rem 0 1.1rem;
-  color: #ffffff;
-  font-size: 1.9rem;
-  font-weight: 800;
-}
-@media (min-width: 640px) { .nr-promo-title { font-size: 2.6rem; } }
-.nr-promo-meta {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: .75rem;
-  margin-bottom: 1.5rem;
-}
-.nr-promo-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-  padding: .5rem 1rem;
-  border-radius: 9999px;
-  background: rgba(255,255,255,.05);
-  border: 1px solid rgba(255,255,255,.1);
-  color: #e2e8f0;
-  font-size: .875rem;
-}
-.nr-promo-chip svg { width: 1rem; height: 1rem; color: var(--bf-orange); flex-shrink: 0; }
-.nr-promo-desc {
-  color: #cbd5e1;
-  font-size: 1.1rem;
-  line-height: 1.7;
-  max-width: 42rem;
-  margin: 0 auto 2.5rem;
-}
-.nr-promo-code-label {
-  color: #94a3b8;
-  font-size: .78rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: .14em;
-  margin-bottom: .8rem;
-}
-.nr-promo-code-box {
-  display: inline-flex;
-  align-items: center;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: .8rem 1.2rem;
-  padding: 1rem 1.75rem;
-  border-radius: .9rem;
-  border: 2px dashed rgba(249,115,22,.5);
-  background: rgba(249,115,22,.06);
-}
-.nr-promo-code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 1.35rem;
-  font-weight: 700;
-  letter-spacing: .16em;
-  color: var(--bf-orange);
-  user-select: all;
-}
-@media (min-width: 640px) { .nr-promo-code { font-size: 1.75rem; } }
-.nr-promo-copy {
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-  padding: .5rem .9rem;
-  border-radius: .6rem;
-  background: rgba(255,255,255,.05);
-  border: 1px solid rgba(255,255,255,.12);
-  color: #e2e8f0;
-  font-size: .85rem;
-  cursor: pointer;
-  transition: background-color .2s ease, border-color .2s ease;
-}
-.nr-promo-copy:hover { background: rgba(255,255,255,.1); border-color: rgba(249,115,22,.45); }
-.nr-promo-copy svg { width: 1rem; height: 1rem; }
-.nr-promo-copy.nr-copied { color: #4ade80; border-color: rgba(74,222,128,.45); }
-.nr-promo-valid { color: #64748b; font-size: .85rem; margin-top: .8rem; }
-.nr-promo-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: .55rem;
-  margin-top: 2.2rem;
-  padding: .95rem 2.2rem;
-  border-radius: .8rem;
-  font-weight: 700;
-  font-size: 1rem;
-  color: #ffffff;
-  background: linear-gradient(90deg, var(--bf-orange), var(--bf-red));
-  box-shadow: 0 12px 28px -12px rgba(249,115,22,.55);
-  transition: transform .2s cubic-bezier(.2,.8,.2,1), box-shadow .25s ease, filter .2s ease;
-}
-.nr-promo-cta:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.05);
-  box-shadow: 0 18px 34px -14px rgba(249,115,22,.6);
-}
-.nr-promo-cta svg { width: 1.1rem; height: 1.1rem; }
-
-/* ============================================================
-   v3 — Noderunners promo restyle (light, on-brand gradient)
-   The original dark band clashed with the site's light sections;
-   these overrides (same selectors, later in file = they win)
-   restyle it as a light brand-mesh band, and add the promo bits
-   used on the meetings event cards.
-   ============================================================ */
-
-/* --- Light brand-mesh background, same language as the hero --- */
-.nr-promo {
-  background:
-    radial-gradient(900px 420px at 85% -15%, rgba(249,115,22,.10), transparent 60%),
-    radial-gradient(820px 400px at -5% 110%, rgba(0,102,204,.10), transparent 55%),
-    linear-gradient(180deg, #ffffff 0%, #f6f8fc 100%);
-  border-top: 1px solid rgba(15,23,42,.06);
-  border-bottom: 1px solid rgba(15,23,42,.06);
-}
-/* thin signature blue-to-orange rule on top, like the nav/footer accent */
-.nr-promo::before {
-  content: "";
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, var(--bf-blue), var(--bf-orange));
-}
-
-/* --- dark-on-light text flips --- */
-.nr-promo-title { color: var(--bf-ink); }
-.nr-promo-desc { color: #4b5563; }
-.nr-promo-code-label { color: #64748b; }
-.nr-promo-valid { color: #94a3b8; }
-
-.nr-promo-chip {
-  background: #ffffff;
-  border-color: rgba(15,23,42,.08);
-  color: #475569;
-  box-shadow: 0 1px 3px rgba(2,6,23,.06);
-}
-
-.nr-promo-code-box {
-  background: #ffffff;
-  box-shadow: 0 6px 18px -8px rgba(249,115,22,.25);
-}
-
-.nr-promo-copy {
-  background: rgba(15,23,42,.04);
-  border-color: rgba(15,23,42,.12);
-  color: #334155;
-}
-.nr-promo-copy:hover { background: rgba(249,115,22,.10); border-color: rgba(249,115,22,.45); }
-
-/* --- Meetings event card: discount tag + mini code box + primary CTA --- */
-.nr-discount-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: .35rem;
-  margin-top: .6rem;
-  padding: .3rem .75rem;
-  border-radius: 9999px;
-  background: linear-gradient(90deg, var(--bf-orange), var(--bf-red));
-  color: #ffffff;
-  font-size: .72rem;
-  font-weight: 700;
-  letter-spacing: .07em;
-  text-transform: uppercase;
-  box-shadow: 0 5px 14px -6px rgba(249,115,22,.55);
-  white-space: nowrap;
-}
-.nr-code-mini {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: .5rem .75rem;
-  flex-wrap: wrap;
-  margin-top: 1rem;
-  padding: .7rem .9rem;
-  border-radius: .7rem;
-  border: 1.5px dashed rgba(249,115,22,.5);
-  background: rgba(249,115,22,.05);
-}
-.nr-code-mini-label {
-  font-size: .72rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: .08em;
-  color: #b45309;
-}
-.nr-code-mini-code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 1rem;
-  font-weight: 700;
-  letter-spacing: .1em;
-  color: var(--bf-orange);
-  user-select: all;
-}
-.nr-card-cta { padding-top: .8rem; padding-bottom: .8rem; }
-.nr-code-mini-note {
-  font-size: .75rem;
-  color: #64748b;
-  text-align: center;
-  margin-top: .55rem;
-}
-
-/* ============================================================
    v4 — smoothness pass, ported from the Lovable/React project
    (bitcoin-friesland/bitcoin-friesland). Same brand palette,
    same motion feel (framer-motion items -> pure CSS). Additive.
@@ -2058,19 +1817,6 @@ button[class*="border-"][class*="rounded"] {
   background-image: linear-gradient(90deg, var(--bf-blue), var(--bf-orange)) !important;
 }
 
-/* ---------- 8. Section rhythm ----------
-   Five sections sit at 64px; only the Noderunners promo band ran 80px.
-   Bringing that one into line is less disruptive than pushing the
-   other five up, and gives the page a steady beat either way. */
-
-section.nr-promo { padding-top: 4rem; padding-bottom: 4rem; }
-
-/* The promo band alone carried three off-scale radii (9.6 / 12.8 /
-   14.4px). Same component, three values - put it on the scale. */
-.nr-promo-cta { border-radius: var(--bf-r-md) !important; }
-.nr-promo-copy { border-radius: var(--bf-r-sm) !important; }
-.nr-promo-code-box { border-radius: var(--bf-r-md) !important; }
-
 /* language dropdown was a one-off 14px */
 .lang-dropdown, nav .absolute.top-full { border-radius: var(--bf-r-md); }
 
@@ -2391,7 +2137,7 @@ body.st { background: #fff; color: var(--st-ink); }
 .st .st-hero--center .st-kicker { margin-bottom: 0.25rem; }
 .st .st-hero--center .st-h1 { margin-top: 1rem; }
 .st .email-invitation { background: var(--st-yellow) !important; background-image: none !important; color: var(--st-ink) !important; }
-.st .email-invitation :is(h3, p) { color: var(--st-ink) !important; }
+.st .email-invitation :is(h2, p) { color: var(--st-ink) !important; }
 .st .email-invitation button { background: #fff !important; color: var(--st-ink) !important; }
 /* Soft blur blobs from the old hero layer do not belong on stickers */
 .st main .absolute.w-64.h-64, .st main [class*="blur-3xl"], .st main [class*="blur-2xl"] { display: none !important; }
@@ -2572,7 +2318,7 @@ body.st main.bg-gradient-to-br.from-white { background: #fff !important; }
 }
 .st #main-content section[class*="bg-gradient-to"][class]:not(.st-hero):is([class*="from-blue-"], [class*="from-friesland-blue"]:not([class*="from-friesland-blue/"])) :is(h2, h3, p, span) { color: #fff !important; }
 /* Wordmark orange darkened for readable contrast */
-.st nav .text-bitcoin-orange, .st footer .text-bitcoin-orange { color: #d9480f !important; }
+.st nav .text-bitcoin-orange, .st footer .text-bitcoin-orange { color: #c2410c !important; }
 .st .support-badge { color: var(--st-ink) !important; }
 .st-sticker--fy .st-flag { width: 1.9rem; height: auto; border: 2px solid #fff; border-radius: 4px; }
 
@@ -3012,3 +2758,10 @@ body.st main.bg-gradient-to-br.from-white { background: #fff !important; }
 .st #businessTable td[data-listed="yes"]::before { content: "✓"; display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; margin-right: 0.35rem; border: 2px solid var(--st-ink); border-radius: 50%; background: #c8f5d6; color: #0b6b2f; font-weight: 800; font-size: 0.8rem; line-height: 1; box-shadow: 2px 2px 0 var(--st-ink); vertical-align: middle; }
 .st #businessTable td[data-listed="yes"] { color: #0b6b2f; }
 .st #businessTable td[data-listed="unknown"] { color: #71717a; font-weight: 600; white-space: normal; }
+
+/* ---------- Contrast fixes (WCAG AA) ---------- */
+/* The generic .st-btn colour came later in the file and won, which gave dark text on blue. */
+.st .st-btn.st-btn--blue { color: #fff !important; }
+.st .link-item p { color: #4b5563; }
+.st .email-invitation h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+.st .email-invitation .st-btn { margin-top: 1rem; }

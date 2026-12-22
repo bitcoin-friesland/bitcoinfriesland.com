@@ -989,7 +989,26 @@ Based on 28 days of Search Console data (20 November to 18 December 2026):
 - **The English calculator title names the words people search for:** "Sats Calculator and Satoshi Converter: sats to EUR and USD". Searches included "satoshi calculator" and "sat converter". The calculator data in all three languages has the same alternative names.
 - Sitemap dates and `llms.txt` are updated. `llms-full.txt` is regenerated.
 
+## Round 53: The big clean-up (December 2026)
+
+A sweep through the whole codebase. Every page went through a browser and an accessibility checker.
+
+- **A stray "+" is gone** from the footer of the support pages (nl, en and fy). The site audit now rejects loose text between list items.
+- **Readable text everywhere.** The Telegram button on the homepage had black text on blue. The descriptions on the links page and the orange "Friesland" in the phone header were too light. All 41 pages now pass the automatic WCAG 2.2 AA checks at phone and desktop width.
+- **The calculator understands both "1.5" and "1,5".** Before, a dot on the Dutch page turned 1.5 euro into 15 euro, because phone keyboards do not always offer a comma.
+- **The "add a link" button on the links page is a real mail link**, with a subject in the language of the page. The headings on that page are in a logical order.
+- **One e-mail address:** info@bitcoinfriesland.com replaces hoi@ on the business pages and in one guide.
+- **Security headers:** browsers always use https (HSTS), and a basic Content-Security-Policy blocks plugins, foreign base URLs, framing by other sites and forms that post elsewhere.
+- Contributor files such as `AGENTS.md` and the test scripts are deployed with the site, but now tell search engines not to index them.
+- Leftover styles and a script from the finished conference promotion are removed.
+- **GitHub now runs the browser tests on every pull request**, including the new `accessibility.test.cjs`.
+
 ## Maintenance notes
+
+### Contributor checks for 12 December 2026
+
+- The contributor and agent guides now include the support form tests that GitHub runs on pull requests. The browser checks are listed separately. No visitor-facing pages changed.
+
 ### README refresh - 18 November 2026
 - The README now opens with the logo, live links and screenshots of the homepage (desktop and phone) and the map page, stored in `docs/img/`.
 - Added a short "How the site works" diagram (pull request, checks, preview, Cloudflare Pages, support forms to Telegram) and listed the blog how-to and the licence in the documentation map.

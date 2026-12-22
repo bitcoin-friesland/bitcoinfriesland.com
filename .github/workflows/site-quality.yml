@@ -21,3 +21,22 @@ jobs:
       - run: node audit-site.cjs
       - run: node --test audit-site.test.cjs maintenance.test.cjs forms-function.test.cjs
       - run: node --check assets/main.js
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+      BROWSER_EXECUTABLE: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      # Test tools only: installed outside the repository, never shipped with the site.
+      - run: npm install --prefix "$RUNNER_TEMP/tools" --no-audit --no-fund --ignore-scripts playwright@1.66.1 axe-core@4.14.1
+      - run: node --test accessibility.test.cjs supporter-flow.test.cjs
+        env:
+          NODE_PATH: ${{ runner.temp }}/tools/node_modules

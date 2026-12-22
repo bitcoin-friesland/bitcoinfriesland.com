@@ -387,3 +387,18 @@ for (const language of ['nl', 'en', 'fy']) {
     assert.equal(await button.locator('span').textContent(), original);
   });
 }
+
+// Phone keyboards often offer only a dot or only a comma.
+for (const [language, cases] of [
+  ['nl', { '1,5': '1.500', '1.5': '1.500', '1.000': '1.000.000', '1.234,50': '1.234.500', '0.01': '10' }],
+  ['en', { '1.5': '1,500', '1,5': '1,500', '1,000': '1,000,000', '1,234.50': '1,234,500', '0.01': '10' }],
+]) {
+  test(`${language}: calculator accepts a dot or a comma as decimal mark`, async (t) => {
+    const page = await openPage(t, `${language}/sats-calculator.html`, true, { [MEMPOOL]: () => ({ EUR: 100000, USD: 110000 }) });
+    await waitForPrices(page);
+    for (const [typed, expected] of Object.entries(cases)) {
+      await page.locator('[data-field="fiat"]').fill(typed);
+      assert.equal(await page.locator('[data-field="sats"]').inputValue(), expected, `typed ${typed}`);
+    }
+  });
+}
