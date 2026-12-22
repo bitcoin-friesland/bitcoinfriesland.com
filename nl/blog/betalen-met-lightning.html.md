@@ -6,7 +6,7 @@
 
 ## 1. Wat is Lightning?
 
-Lightning is een snelle laag bovenop Bitcoin. Betalingen gaan via zogeheten kanalen en worden pas later op de Bitcoin-blockchain verrekend. Daardoor zijn ze vrijwel direct binnen en kosten ze doorgaans een fractie van een cent. Voor kleine, dagelijkse bedragen is Lightning de handigste manier om met bitcoin te betalen.
+Lightning is een snelle laag bovenop Bitcoin. Betalingen gaan via zogeheten kanalen en worden pas later op de Bitcoin-blockchain verrekend. Daardoor zijn ze vrijwel direct binnen en kosten ze meestal heel weinig. Voor kleine, dagelijkse bedragen is Lightning de handigste manier om met bitcoin te betalen.
 
 ## 2. Kies een Lightning-wallet
 
@@ -26,13 +26,13 @@ Houd op je telefoon alleen een bedrag dat je ook in je portemonnee zou hebben. W
 
 ## Veelgestelde vragen
 
-**Wat kost betalen met bitcoin?** Met Lightning meestal een fractie van een cent. Bij een gewone bitcoinbetaling (on-chain) betaal je netwerkkosten. Die hangen af van de drukte en niet van het bedrag.
+**Wat kost betalen met bitcoin?** Met Lightning vaak een paar cent of minder. Je wallet en de route bepalen de kosten; sommige wallets rekenen een klein percentage. Bij een gewone bitcoinbetaling (on-chain) betaal je netwerkkosten. Die hangen af van de drukte en niet van het bedrag.
 
-**Hoe lang duurt een bitcoinbetaling?** Met Lightning een paar seconden. On-chain duurt het gemiddeld ongeveer tien minuten tot de betaling in een blok staat, en bij drukte langer.
+**Hoe lang duurt een bitcoinbetaling?** Met Lightning meestal een paar seconden. On-chain wacht je tot de betaling in een blok staat. Er komt gemiddeld elke tien minuten een blok bij, maar bij drukte of met lage netwerkkosten kan het uren of langer duren.
 
 **Heb ik een hele bitcoin nodig om te betalen?** Nee. 1 bitcoin is 100 miljoen sats, dus je betaalt ook een kop koffie gewoon in sats.
 
-**Kan ik een bitcoinbetaling terugdraaien?** Nee. Controleer daarom altijd het bedrag voordat je bevestigt. Ging er iets mis? Vraag de ontvanger om het terug te sturen.
+**Kan ik een bitcoinbetaling terugdraaien?** Nee, een voltooide Lightning-betaling en een bevestigde on-chain betaling kun je zelf niet terugdraaien. Controleer daarom altijd het bedrag voordat je bevestigt. Ging er iets mis? Vraag de ontvanger om het terug te sturen.
 
 ## Kort samengevat
 

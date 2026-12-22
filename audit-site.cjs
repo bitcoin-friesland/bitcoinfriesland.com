@@ -74,10 +74,10 @@ for (const file of pages) {
   const source = fs.readFileSync(file, 'utf8');
   // A copied page easily keeps the share title or description of the original.
   for (const key of ['og:title', 'og:description', 'twitter:title', 'twitter:description']) {
-    const value = source.match(new RegExp(`(?:property|name)="${key}" content="([^"]*)"`))?.[1];
+    const value = matchContent(source, key.startsWith('og:') ? 'property' : 'name', key);
     if (!value) continue;
     const first = shareTexts.get(`${key}|${value}`);
-    if (first) report(file, `${key} is the same as on ${path.relative(root, first)}: "${value.slice(0, 60)}"`);
+    if (first) report(file, `${key} is the same as on ${relative(first)}: "${value.slice(0, 60)}"`);
     else shareTexts.set(`${key}|${value}`, file);
   }
   const canonical = source.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i)?.[1];
