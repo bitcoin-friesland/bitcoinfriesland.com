@@ -185,3 +185,12 @@ test('stray text between list items is reported', (t) => {
   assert.equal(result.status, 1);
   assert.match(result.output, /nl\/support\.html: stray text between list items or table cells: "\+"/);
 });
+
+test('a share title copied from another page is reported', (t) => {
+  const directory = fixture(t);
+  const title = fs.readFileSync(path.join(directory, 'nl/blog/bitcoin-veilig-bewaren.html'), 'utf8').match(/property="og:title" content="([^"]*)"/)[1];
+  edit(directory, 'nl/blog/betalen-met-lightning.html', source => source.replace(/(property="og:title" content=")[^"]*/, `$1${title}`));
+  const result = audit(directory);
+  assert.equal(result.status, 1);
+  assert.match(result.output, /og:title is the same as on nl\/blog\//);
+});
