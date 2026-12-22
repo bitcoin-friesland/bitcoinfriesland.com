@@ -1003,6 +1003,15 @@ A sweep through the whole codebase. Every page went through a browser and an acc
 - Leftover styles and a script from the finished conference promotion are removed.
 - **GitHub now runs the browser tests on every pull request**, including the new `accessibility.test.cjs`.
 
+## Round 54: Betalen met bitcoin (December 2026)
+
+Search Console showed "betalen met bitcoin" at position 15 for the Lightning guide, while the title did not lead with those words.
+
+- **The guide answers the question first.** New title and heading "Betalen met bitcoin: zo werkt het met Lightning", a direct answer in the first sentence, the map numbers, and four short questions about costs, speed, sats and refunds. The address stays the same.
+- **Three guides had the wrong share preview.** Safe storage, paying and accepting bitcoin all showed the title and text of the beginner guide on WhatsApp, X, Facebook and LinkedIn. Every guide now has its own, and the audit rejects a copied share text. The how-to for new posts mentions the fields.
+- **The map pages list all 20 towns with the number of places** (nl, en and fy). A test compares that list and the guide's numbers with the table.
+- "Wat is Bitcoin?" links to the guide, and the "Lees ook" links use the same words as the new title.
+
 ## Maintenance notes
 
 ### Contributor checks for 12 December 2026

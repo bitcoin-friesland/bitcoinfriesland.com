@@ -18,7 +18,7 @@ Important facts:
 - Bitcoin Friesland was started by two Noderunners (https://noderunners.network/).
 - Follow the community on Nostr (npub15qgfat6kkmzecup683u64lalqdceaejq97d8z8njhwk0c68umx6qcs5dcm) and on X (@bitcoinfryslan).
 
-Last updated: 21 December 2026.
+Last updated: 22 December 2026.
 
 ## Quick answers
 
@@ -32,7 +32,7 @@ Last updated: 21 December 2026.
 
 **How can a business start accepting Bitcoin?** The business page explains a simple point-of-sale setup, custodial versus self-custodial options and bookkeeping basics. Bitcoin Friesland offers no paid consultancy.
 
-**Are there upcoming meetups?** As of 12 December 2026, no new date is listed. The 11 December Heerenveen meetup is in the archive. Check https://bitcoinfriesland.com/nl/meetings for the current schedule. New dates are shared first at https://t.me/bitcoinfriesland.
+**Are there upcoming meetups?** As of 22 December 2026, no new date is listed. The 11 December Heerenveen meetup is in the archive. Check https://bitcoinfriesland.com/nl/meetings for the current schedule. New dates are shared first at https://t.me/bitcoinfriesland.
 
 **How often are there meetups?** Since 2025 there has been a meetup roughly every month or two, in towns such as Sneek, Leeuwarden, Harlingen, Drachten and Heerenveen, plus a yearly summer BBQ. Most meetups are free to attend; some events have their own contribution, for example EUR 25 in sats for the August 2026 BBQ and EUR 15 for the January 2026 New Year drinks. Food and drinks can usually be paid in sats.
 
@@ -86,7 +86,7 @@ Last updated: 21 December 2026.
 - [Dutch RSS feed](https://bitcoinfriesland.com/nl/blog/rss.xml): Machine-readable feed for new articles.
 - [Getting started with Bitcoin in Friesland](https://bitcoinfriesland.com/nl/blog/beginnen-met-bitcoin-in-friesland.html.md): Practical Dutch beginner guide.
 - [Storing bitcoin safely](https://bitcoinfriesland.com/nl/blog/bitcoin-veilig-bewaren.html.md): Dutch guide to recovery phrases, hardware wallets and avoiding scams.
-- [Paying with Lightning](https://bitcoinfriesland.com/nl/blog/betalen-met-lightning.html.md): Dutch guide to Lightning wallets, paying by QR code and where to pay in Friesland.
+- [Paying with bitcoin](https://bitcoinfriesland.com/nl/blog/betalen-met-lightning.html.md): Dutch guide to paying with bitcoin over Lightning: wallets, QR codes, costs, speed and where to pay in Friesland.
 - [Accepting Bitcoin as a business](https://bitcoinfriesland.com/nl/blog/bitcoin-accepteren-als-ondernemer.html.md): Dutch step-by-step guide for Frisian businesses: payment apps, till, bookkeeping.
 
 ## Other useful pages

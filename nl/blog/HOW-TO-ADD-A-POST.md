@@ -13,6 +13,10 @@ Short and simple. No coding needed beyond copy, paste and edit text.
    `<head>` and `</head>`):
    - the `<title>` text
    - the `description` text
+   - the share texts, which WhatsApp, X, Facebook and LinkedIn show: `og:title`,
+     `og:description`, `og:image`, `og:image:alt`, `twitter:title`,
+     `twitter:description`, `twitter:image` and `twitter:image:alt`. The audit
+     fails when two pages have the same share title or description
    - every place that has the old file name in a web address, change it to your
      new file name (there are a few: canonical, og:url, and the data block).
      Web addresses never end in `.html`: the file `my-post.html` is published as

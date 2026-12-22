@@ -113,6 +113,11 @@ test('map hero numbers and town dots match the business list', () => {
   };
   const dutch = towns(fs.readFileSync(path.join(__dirname, 'nl', 'map.html'), 'utf8'));
   const unique = new Set(dutch);
+  const count = (name) => dutch.filter((town) => town === name).length;
+  const sentence = `${dutch.length} plekken in ${unique.size} Friese plaatsen, waarvan ${count('Sneek')} in Sneek en ${count('Leeuwarden')} in Leeuwarden`;
+  for (const file of ['betalen-met-lightning.html', 'betalen-met-lightning.html.md']) {
+    assert.ok(fs.readFileSync(path.join(__dirname, 'nl/blog', file), 'utf8').includes(sentence), `${file}: update the map numbers`);
+  }
   for (const language of ['nl', 'en', 'fy']) {
     const html = fs.readFileSync(path.join(__dirname, language, 'map.html'), 'utf8');
     const stat = (name) => Number(html.match(new RegExp(`data-stat="${name}">(\\d+)<`))[1]);
@@ -121,6 +126,10 @@ test('map hero numbers and town dots match the business list', () => {
     assert.equal(stat('towns'), unique.size, `${language}: towns count`);
     assert.equal(stat('sneek'), dutch.filter((town) => town === 'Sneek').length, `${language}: Sneek count`);
     const dots = new Set([...html.matchAll(/data-town="([^"]+)"/g)].map((match) => match[1]));
+    const perTown = new Map();
+    for (const town of towns(html)) perTown.set(town, (perTown.get(town) || 0) + 1);
+    const listed = [...html.match(/<p data-towns[^>]*>([^<]*)<\/p>/)[1].split(': ')[1].matchAll(/(?:^|, | en | and )([^,()]+?) \((\d+)\)/g)].map((match) => [match[1], Number(match[2])]);
+    assert.deepEqual(listed.sort(), [...perTown].sort(), `${language}: the list of towns above the table matches the table`);
     for (const town of unique) assert.ok(dots.has(town), `${language}: no map dot for ${town}; add its coordinates to the hero map`);
   }
 });
