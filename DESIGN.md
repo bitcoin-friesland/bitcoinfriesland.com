@@ -255,6 +255,8 @@ Replace all of them together, never just one.
 - Dutch website copy: no emphasis accents ("een", not "één"), but keep the
   spelling marks that belong to the word (ideeën, cliënten, geïnteresseerd).
 - Write for a curious neighbour, not for a cryptographer. Short sentences.
+- Places to buy bitcoin: name the same three everywhere, Strike, wave.space
+  and Bitonic. A maintenance test checks this.
 - Disclaimers may wink, but must keep their substance: prices swing, lost
   keys or custodial platforms can mean losing everything, no deposit
   guarantee, not financial advice. The footer risk-warning label stays short

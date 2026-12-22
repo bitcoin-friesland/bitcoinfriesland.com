@@ -133,3 +133,19 @@ test('map hero numbers and town dots match the business list', () => {
     for (const town of unique) assert.ok(dots.has(town), `${language}: no map dot for ${town}; add its coordinates to the hero map`);
   }
 });
+
+// The site names the same three places to buy bitcoin on every page. See DESIGN.md before changing them.
+test('pages name only Strike, wave.space and Bitonic as places to buy bitcoin', () => {
+  const walk = (directory) => fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const child = path.join(directory, entry.name);
+    return entry.isDirectory() ? walk(child) : /\.(html|md|xml)$/.test(entry.name) ? [child] : [];
+  });
+  const files = [...['nl', 'en', 'fy'].flatMap((language) => walk(path.join(__dirname, language))), path.join(__dirname, 'llms.txt')];
+  for (const file of files) {
+    assert.doesNotMatch(fs.readFileSync(file, 'utf8'), /\b(Bitvavo|Coinbase|Kraken|Binance|Bitpanda|Revolut)\b/, path.relative(__dirname, file));
+  }
+  for (const page of ['nl/index.html', 'en/index.html', 'fy/index.html', 'nl/consumers.html', 'en/consumers.html', 'fy/consumers.html', 'nl/links.html', 'en/links.html', 'fy/links.html', 'nl/blog/beginnen-met-bitcoin-in-friesland.html']) {
+    const text = fs.readFileSync(path.join(__dirname, page), 'utf8');
+    for (const name of ['Strike', 'wave.space', 'Bitonic']) assert.ok(text.includes(name), `${page}: missing ${name}`);
+  }
+});
